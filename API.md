@@ -42,14 +42,14 @@ DELETE | /movie/cover | Delete movie cover picture
 Method | API | Description
 --------- | --------- | -----------
 POST | /review | Register a review
-POST | /review/like | Register review like
+POST | /review/like | Register a review like
 POST | /review/comment | Register a comment about review
 GET | /review/detail | Get review detail
 GET | /review/list | Get review list
 GET | /review/likes | Get review like infos
 GET | /review/comment/list | Get review comment list
 PATCH | /review | Update a review
-PATCH | /review/like | Update review like
+PATCH | /review/like | Update a review like
 PUT | /review/comment | Update a review comment
 DELETE | /review | Delete a review
 DELETE | /review/comment | Delete a review comment
