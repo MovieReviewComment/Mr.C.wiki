@@ -57,3 +57,11 @@ DELETE | /review/comment | Delete a review comment
 ## Comment
 Method | API | Description
 --------- | --------- | -----------
+POST | /comment | Register a comment
+POST | /comment/like | Register a comment like
+GET | /comment/detail | Get comment detail
+GET | /comment/list | Get comment list
+GET | /comment/likes | Get comment like infos
+PATCH | /comment | Update a comment
+PATCH | /comment/like | Update a comment like
+DELETE | /comment | Delete a comment
