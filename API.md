@@ -27,13 +27,13 @@ Method | API | Description
 ## Movie
 Method | API | Description
 --------- | --------- | -----------
-POST | /movie | Register movie information
-POST | /movie/cover | Register movie cover picture
-GET | /movie/find | Search movie
+POST | /movie | Register a movie
+POST | /movie/cover | Register movie cover pictures
+GET | /movie/search | Search movie
+GET | /movie/detail | Get movie detail
 GET | /movie/list | Get movie list
-GET | /movie/detail | Get movie detail information
 GET | /movie/cover | Get movie cover picture
-PATCH | /movie | Update movie information
+PATCH | /movie | Update a movie
 PUT | /movie/cover | Update movie cover picture
 DELETE | /movie/cover | Delete movie cover picture
 
@@ -41,6 +41,18 @@ DELETE | /movie/cover | Delete movie cover picture
 ## Review
 Method | API | Description
 --------- | --------- | -----------
+POST | /review | Register a review
+POST | /review/like | Register review like
+POST | /review/comment | Register a comment about review
+GET | /review/detail | Get review detail
+GET | /review/list | Get review list
+GET | /review/likes | Get review like infos
+GET | /review/comment/list | Get review comment list
+PATCH | /review | Update a review
+PATCH | /review/like | Update review like
+PUT | /review/comment | Update a review comment
+DELETE | /review | Delete a review
+DELETE | /review/comment | Delete a review comment
 
 ## Comment
 Method | API | Description
