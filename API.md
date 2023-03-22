@@ -1,11 +1,11 @@
 ## Home
-method | API | Description
+Method | API | Description
 --------- | --------- | -----------
 GET | / | Get home information
 
 
 ## Auth
-method | API | Description
+Method | API | Description
 --------- | --------- | -----------
 POST | /auth/sign-up | Create account
 POST | /auth/sign-in | Login
@@ -13,19 +13,19 @@ POST | /auth/sign-out | Logout
 DELETE | /auth/withdraw | Delete account
 
 ## User
-method | API | Description
+Method | API | Description
 --------- | --------- | -----------
 
 ## Profile
-method | API | Description
+Method | API | Description
 --------- | --------- | -----------
 
 ## Admin
-method | API | Description
+Method | API | Description
 --------- | --------- | -----------
 
 ## Movie
-method | API | Description
+Method | API | Description
 --------- | --------- | -----------
 POST | /movie | Register movie information
 POST | /movie/cover | Register movie cover picture
@@ -39,9 +39,9 @@ DELETE | /movie/cover | Delete movie cover picture
 
 
 ## Review
-method | API | Description
+Method | API | Description
 --------- | --------- | -----------
 
 ## Comment
-method | API | Description
+Method | API | Description
 --------- | --------- | -----------
