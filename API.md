@@ -19,19 +19,6 @@
 | Update          | PATCH         | `/v1/movies/*/covers/*`  | Update movie cover pictures |
 | Delete          | DELETE        | `/v1/movies/*`           | Delete a movie              |
 
-Method | API | Description
---------- | --------- | -----------
-POST | /movie | Register a movie
-POST | /movie/cover | Register movie cover pictures
-GET | /movie/search | Search movie
-GET | /movie/detail | Get movie detail
-GET | /movie/list | Get movie list
-GET | /movie/cover | Get movie cover picture
-PATCH | /movie | Update a movie
-PUT | /movie/cover | Update movie cover picture
-DELETE | /movie/cover | Delete movie cover picture
-
-
 ## Review
 Method | API | Description
 --------- | --------- | -----------
