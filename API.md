@@ -1,24 +1,24 @@
 ## User
-|HTTP Method | API | Description|
----------- | --------- | -------------- |
-|POST | /user/sign-up | Create account |
-|POST | /user/sign-in | Login account  |
-|POST | /user/sign-out | Logout account|
-|DELETE | /user/withdrawal | Delete account|
-
-## User
-Method | API | Description
---------- | --------- | -----------
-
-## Profile
-Method | API | Description
---------- | --------- | -----------
-
-## Admin
-Method | API | Description
---------- | --------- | -----------
+| Standard Method | HTTP Method   | URL                 | Description    |
+| --------------- | ------------- | ------------------- | -------------- |
+| Create          | POST          | /v1/user/sign-up    | Create account |
+| Create          | POST          | /v1/user/sign-in    | Login account  |
+| Delete          | DELETE        | /v1/user/sign-out   | Logout account |
+| Delete          | DELETE        | /v1/user/withdrawal | Delete account |
 
 ## Movie
+| Standard Method | HTTP Method   | URL                    | Description                 |
+| --------------- | ------------- | ---------------------- | --------------------------- |
+| Create          | POST          | /v1/movies             | Upload a movie              |
+| Create          | POST          | /v1/movies/*/covers/*  | Upload movie cover pictures |
+| Search          | GET           | /v1/movies:search      | Search movie                |
+| Get             | GET           | /v1/movies/*           | Get a movie detail          |
+| List            | GET           | /v1/movies/*           | List movie                  |
+| List            | GET           | /v1/movies/*/covers/*  | Get movie cover pictures    |
+| Update          | PATCH         | /v1/movies/*           | Update a movie              |
+| Update          | PATCH         | /v1/movies/*/covers/*  | Update movie cover pictures |
+| Delete          | DELETE        | /v1/movies/*           | Delete a movie              |
+
 Method | API | Description
 --------- | --------- | -----------
 POST | /movie | Register a movie
