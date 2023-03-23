@@ -1,16 +1,10 @@
-## Home
-Method | API | Description
---------- | --------- | -----------
-GET | / | Get home information
-
-
-## Auth
-Method | API | Description
---------- | --------- | -----------
-POST | /auth/sign-up | Create account
-POST | /auth/sign-in | Login
-POST | /auth/sign-out | Logout
-DELETE | /auth/withdraw | Delete account
+## User
+|HTTP Method | API | Description|
+---------- | --------- | -------------- |
+|POST | /user/sign-up | Create account |
+|POST | /user/sign-in | Login account  |
+|POST | /user/sign-out | Logout account|
+|DELETE | /user/withdrawal | Delete account|
 
 ## User
 Method | API | Description
