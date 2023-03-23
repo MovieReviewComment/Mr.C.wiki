@@ -9,8 +9,8 @@
 ## Movie
 | Standard Method | HTTP Method   | URL                    | Description                 |
 | --------------- | ------------- | ---------------------- | --------------------------- |
-| Create          | POST          | /v1/movies             | Upload a movie              |
-| Create          | POST          | /v1/movies/*/covers/*  | Upload movie cover pictures |
+| Create          | POST          | `/v1/movies`             | Upload a movie              |
+| Create          | POST          | `/v1/movies/*/covers/*`  | Upload movie cover pictures |
 | Search          | GET           | /v1/movies:search      | Search movie                |
 | Get             | GET           | /v1/movies/*           | Get a movie detail          |
 | List            | GET           | /v1/movies/*           | List movie                  |
