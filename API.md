@@ -15,8 +15,8 @@
 | Get             | GET           | `/v1/movies/*`           | Get a movie detail          |
 | List            | GET           | `/v1/movies/*`           | List movie                  |
 | List            | GET           | `/v1/movies/*/covers/*`  | Get movie cover pictures    |
-| Update          | PATCH         | `/v1/movies/*`           | Update a movie              |
-| Update          | PATCH         | `/v1/movies/*/covers/*`  | Update movie cover pictures |
+| Update          | PUT           | `/v1/movies/*`           | Update a movie              |
+| Update          | PUT           | `/v1/movies/*/covers/*`  | Update movie cover pictures |
 | Delete          | DELETE        | `/v1/movies/*`           | Delete a movie              |
 
 ## Review
