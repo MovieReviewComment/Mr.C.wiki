@@ -1,7 +1,12 @@
+LB mrc.com/api/v1
+
+mrc-pruner
+mrc-back
+
 ## User
 | Standard Method | HTTP Method   | URL                   | Description    |
 | --------------- | ------------- | --------------------- | -------------- |
-| Create          | POST          | `/v1/user/sign-up`    | Create account |
+| Create          | POST          | `/api/v1/user/sign-up`| Create account |
 | Create          | POST          | `/v1/user/sign-in`    | Login account  |
 | Delete          | DELETE        | `/v1/user/sign-out`   | Logout account |
 | Delete          | DELETE        | `/v1/user/withdrawal` | Delete account |
@@ -9,12 +14,11 @@
 ## Movie
 | Standard Method | HTTP Method   | URL                      | Description                 |
 | --------------- | ------------- | ------------------------ | --------------------------- |
-| Create          | POST          | `/v1/movies`             | Upload a movie              |
-| Create          | POST          | `/v1/movies/*/covers/*`  | Upload movie cover pictures |
-| Search          | GET           | `/v1/movies:search`      | Search movie                |
-| Get             | GET           | `/v1/movies/*`           | Get a movie detail          |
-| List            | GET           | `/v1/movies/*`           | List movie                  |
-| List            | GET           | `/v1/movies/*/covers/*`  | Get movie cover pictures    |
+| Create          | POST          | `/v1/movies`             | Create a movie              |
+| Create          | POST          | `/v1/movies/{id}/covers` | Upload movie cover pictures |
+| Get             | GET           | `/v1/movies/{id}`        | Get a movie detail          |
+| List            | GET           | `/v1/movies`             | List movie                  |
+| List            | GET           | `/v1/movies/*/covers`    | List movie cover pictures    |
 | Update          | PUT           | `/v1/movies/*`           | Update a movie              |
 | Update          | PUT           | `/v1/movies/*/covers/*`  | Update movie cover pictures |
 | Delete          | DELETE        | `/v1/movies/*`           | Delete a movie              |
