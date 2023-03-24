@@ -1,52 +1,21 @@
-LB mrc.com/api/v1
-
-mrc-pruner
-mrc-back
-
 ## User
-| Standard Method | HTTP Method   | URL                   | Description    |
-| --------------- | ------------- | --------------------- | -------------- |
-| Create          | POST          | `/api/v1/user/sign-up`| Create account |
-| Create          | POST          | `/v1/user/sign-in`    | Login account  |
-| Delete          | DELETE        | `/v1/user/sign-out`   | Logout account |
-| Delete          | DELETE        | `/v1/user/withdrawal` | Delete account |
+| Standard Method | HTTP Method   | URL                       | Description    |
+| --------------- | ------------- | ------------------------- | -------------- |
+| Create          | POST          | `/api/v1/user/sign-up`    | Create account |
+| Create          | POST          | `/api/v1/user/sign-in`    | Login account  |
+| Delete          | DELETE        | `/api/v1/user/sign-out`   | Logout account |
+| Delete          | DELETE        | `/api/v1/user/withdrawal` | Delete account |
 
 ## Movie
-| Standard Method | HTTP Method   | URL                      | Description                 |
-| --------------- | ------------- | ------------------------ | --------------------------- |
-| Create          | POST          | `/v1/movies`             | Create a movie              |
-| Create          | POST          | `/v1/movies/{id}/covers` | Upload movie cover pictures |
-| Get             | GET           | `/v1/movies/{id}`        | Get a movie detail          |
-| List            | GET           | `/v1/movies`             | List movie                  |
-| List            | GET           | `/v1/movies/*/covers`    | List movie cover pictures    |
-| Update          | PUT           | `/v1/movies/*`           | Update a movie              |
-| Update          | PUT           | `/v1/movies/*/covers/*`  | Update movie cover pictures |
-| Delete          | DELETE        | `/v1/movies/*`           | Delete a movie              |
-
-## Review
-Method | API | Description
---------- | --------- | -----------
-POST | /review | Register a review
-POST | /review/like | Register a review like
-POST | /review/comment | Register a comment about review
-GET | /review/detail | Get review detail
-GET | /review/list | Get review list
-GET | /review/likes | Get review like infos
-GET | /review/comment/list | Get review comment list
-PATCH | /review | Update a review
-PATCH | /review/like | Update a review like
-PUT | /review/comment | Update a review comment
-DELETE | /review | Delete a review
-DELETE | /review/comment | Delete a review comment
-
-## Comment
-Method | API | Description
---------- | --------- | -----------
-POST | /comment | Register a comment
-POST | /comment/like | Register a comment like
-GET | /comment/detail | Get comment detail
-GET | /comment/list | Get comment list
-GET | /comment/likes | Get comment like infos
-PATCH | /comment | Update a comment
-PATCH | /comment/like | Update a comment like
-DELETE | /comment | Delete a comment
+| Standard Method | HTTP Method   | URL                          | Description                 |
+| --------------- | ------------- | ---------------------------- | ---------------------------- |
+| Create          | POST          | `/api/v1/movies`             | Create a movie              |
+| Create          | POST          | `/api/v1/movies/{movie_id}/covers` | Create movie cover pictures |
+| Create          | POST          | `/api/v1/movies/{movie_id}/reviews` | Create a movie review |
+| Create          | POST          | `/api/v1/movies/{movie_id}/reviews/{review_id}/likes` | Create a movie  review like |
+| Get             | GET           | `/api/v1/movies/{movie_id}`        | Get a movie detail          |
+| List            | GET           | `/api/v1/movies`             | List movie                  |
+| List            | GET           | `/api/v1/movies/{movie_id}/covers`    | List movie cover pictures   |
+| Replace         | PUT           | `/api/v1/movies/{movie_id}`           | Replace a movie             |
+| Replace         | PUT           | `/api/v1/movies/{movie_id}/covers/`  | Replace movie cover pictures|
+| Delete          | DELETE        | `/api/v1/movies/{movie_id}`           | Delete a movie              |
