@@ -1,21 +1,29 @@
 ## User
 | Standard Method | HTTP Method   | URL                       | Description    |
 | --------------- | ------------- | ------------------------- | -------------- |
-| Create          | POST          | `/api/v1/user/sign-up`    | Create account |
 | Create          | POST          | `/api/v1/user/sign-in`    | Login account  |
 | Delete          | DELETE        | `/api/v1/user/sign-out`   | Logout account |
 | Delete          | DELETE        | `/api/v1/user/withdrawal` | Delete account |
 
-## Movie
-| Standard Method | HTTP Method   | URL                          | Description                 |
-| --------------- | ------------- | ---------------------------- | ---------------------------- |
-| Create          | POST          | `/api/v1/movies`             | Create a movie              |
-| Create          | POST          | `/api/v1/movies/{movie_id}/covers` | Create movie cover pictures |
-| Create          | POST          | `/api/v1/movies/{movie_id}/reviews` | Create a movie review |
-| Create          | POST          | `/api/v1/movies/{movie_id}/reviews/{review_id}/likes` | Create a movie  review like |
-| Get             | GET           | `/api/v1/movies/{movie_id}`        | Get a movie detail          |
-| List            | GET           | `/api/v1/movies`             | List movie                  |
-| List            | GET           | `/api/v1/movies/{movie_id}/covers`    | List movie cover pictures   |
-| Replace         | PUT           | `/api/v1/movies/{movie_id}`           | Replace a movie             |
-| Replace         | PUT           | `/api/v1/movies/{movie_id}/covers/`  | Replace movie cover pictures|
-| Delete          | DELETE        | `/api/v1/movies/{movie_id}`           | Delete a movie              |
+## Review
+| Standard Method | HTTP Method | URL                                                 | Description             |
+| --------------- | ----------- | --------------------------------------------------- | ----------------------- |
+| Create          | POST        | `/api/v1/reviews`                                   | Create a review         |
+| Create          | POST        | `/api/v1/reviews/{review_id}/comments`              | Create a review comment |
+| Get             | GET         | `/api/v1/reviews/{review_id}`                       | Get a review detail     |
+| List            | GET         | `/api/v1/reviews`                                   | List reviews            |
+| List            | GET         | `/api/v1/reviews/{review_id}/comments`              | List review comments    |
+| Replace         | PUT         | `/api/v1/reviews/{review_id}`                       | Replace a review        |
+| Replace         | PUT         | `/api/v1/reviews/{review_id}/comments/{comment_id}` | Replace a review comment                        |
+| Delete          | DELETE      | `/api/v1/reviews/{review_id}`                       | Delete a review         |
+| Delete          | DELETE      | `/api/v1/reviews/{review_id}/comments/{comment_id}` | Delete a review comment |
+
+
+## One Line Comment
+| Standard Method | HTTP Method | URL                                           | Description                   |
+| --------------- | ----------- | --------------------------------------------- | ----------------------------- |
+| Create          | POST        | `/api/v1/oneLineComments`                     | Create a one line comment     |
+| Get             | GET         | `/api/v1/oneLineComments/{oneLineComment_id}` | Get a one line comment detail |
+| List            | GET         | `/api/v1/oneLineComments`                     | List one line comments        |
+| Replace         | PUT         | `/api/v1/oneLineComments/{oneLineComment_id}` | Replace one line comment      |
+| Delete          | DELETE      | `/api/v1/oneLineComments/{oneLineCommend_id}` | Delete a one line comment                              |
