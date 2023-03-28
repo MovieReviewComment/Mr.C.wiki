@@ -10,7 +10,6 @@
 | ----------- | ----------- | --------------------------- | ------------------ |
 | Create      | POST        | `/api/v1/admins`            | Create a admin     |
 | Get         | GET         | `/api/v1/admins/{admin_id}` | Get a admin detail |
-| List        | GET         | `/api/v1/admins`            | List admins        |
 | Replace     | PUT         | `/api/v1/admins/{admin_id}` | Replace a admin    |
 | Delete      | DELETE      | `/api/v1/admins/{admin_id}` | Delete a admin     |
 
