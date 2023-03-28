@@ -29,11 +29,11 @@
 | Delete      | DELETE      | `/api/v1/reviews/{review_id}/comments/{comment_id}` | Delete a review comment  |
 
 
-## One Line Comment
-| REST Method | HTTP Method | URL                                           | Description                   |
-| ----------- | ----------- | --------------------------------------------- | ----------------------------- |
-| Create      | POST        | `/api/v1/oneLineComments`                     | Create a one line comment     |
-| Get         | GET         | `/api/v1/oneLineComments/{oneLineComment_id}` | Get a one line comment detail |
-| List        | GET         | `/api/v1/oneLineComments`                     | List one line comments        |
-| Replace     | PUT         | `/api/v1/oneLineComments/{oneLineComment_id}` | Replace one line comment      |
-| Delete      | DELETE      | `/api/v1/oneLineComments/{oneLineComment_id}` | Delete a one line comment     |
+## Assessment
+| REST Method | HTTP Method | URL                                   | Description             |
+| ----------- | ----------- | ------------------------------------- |:----------------------- |
+| Create      | POST        | `/api/v1/assessments`                 | Create a assessment     |
+| Get         | GET         | `/api/v1/assessments/{assessment_id}` | Get a assessment detail |
+| List        | GET         | `/api/v1/assessments`                 | List assessments        |
+| Replace     | PUT         | `/api/v1/assessments/{assessment_id}` | Replace a assessment    |
+| Delete      | DELETE      | `/api/v1/assessments/{assessment_id}` | Delete a assessment     |
