@@ -15,24 +15,24 @@
 
 
 ## Review
-| REST Method | HTTP Method | URL                                                 | Description              |
-| ----------- | ----------- | --------------------------------------------------- | ------------------------ |
-| Create      | POST        | `/api/v1/reviews`                                   | Create a review          |
-| Create      | POST        | `/api/v1/reviews/{review_id}/comments`              | Create a review comment  |
-| Get         | GET         | `/api/v1/reviews/{review_id}`                       | Get a review detail      |
-| List        | GET         | `/api/v1/reviews`                                   | List reviews             |
-| List        | GET         | `/api/v1/reviews/{review_id}/comments`              | List review comments     |
-| Replace     | PUT         | `/api/v1/reviews/{review_id}`                       | Replace a review         |
-| Replace     | PUT         | `/api/v1/reviews/{review_id}/comments/{comment_id}` | Replace a review comment |
-| Delete      | DELETE      | `/api/v1/reviews/{review_id}`                       | Delete a review          |
-| Delete      | DELETE      | `/api/v1/reviews/{review_id}/comments/{comment_id}` | Delete a review comment  |
+| REST Method | HTTP Method | URL                                              | Description            |
+| ----------- | ----------- | ------------------------------------------------ | ---------------------- |
+| Create      | POST        | `/api/v1/reviews`                                | Create a reply         |
+| Create      | POST        | `/api/v1/reviews/{review_id}/replies`            | Create a review reply  |
+| Get         | GET         | `/api/v1/reviews/{review_id}`                    | Get a review detail    |
+| List        | GET         | `/api/v1/reviews`                                | List reviews           |
+| List        | GET         | `/api/v1/reviews/{review_id}/replies`            | List review replies    |
+| Replace     | PUT         | `/api/v1/reviews/{review_id}`                    | Replace a review       |
+| Replace     | PUT         | `/api/v1/reviews/{review_id}/replies/{reply_id}` | Replace a review reply |
+| Delete      | DELETE      | `/api/v1/reviews/{review_id}`                    | Delete a review        |
+| Delete      | DELETE      | `/api/v1/reviews/{review_id}/replies/{reply_id}` | Delete a review reply  |
 
 
-## Assessment
-| REST Method | HTTP Method | URL                                   | Description             |
-| ----------- | ----------- | ------------------------------------- |:----------------------- |
-| Create      | POST        | `/api/v1/assessments`                 | Create a assessment     |
-| Get         | GET         | `/api/v1/assessments/{assessment_id}` | Get a assessment detail |
-| List        | GET         | `/api/v1/assessments`                 | List assessments        |
-| Replace     | PUT         | `/api/v1/assessments/{assessment_id}` | Replace a assessment    |
-| Delete      | DELETE      | `/api/v1/assessments/{assessment_id}` | Delete a assessment     |
+## Comment
+| REST Method | HTTP Method | URL                             | Description          |
+| ----------- | ----------- | ------------------------------- |:-------------------- |
+| Create      | POST        | `/api/v1/comments`              | Create a comment     |
+| Get         | GET         | `/api/v1/comments/{comment_id}` | Get a comment detail |
+| List        | GET         | `/api/v1/comments`              | List comments        |
+| Replace     | PUT         | `/api/v1/comments/{comment_id}` | Replace a comment    |
+| Delete      | DELETE      | `/api/v1/comments/{comment_id}` | Delete a comment     |
