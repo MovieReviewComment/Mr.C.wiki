@@ -84,6 +84,7 @@
 | direction  | string | Criteria for Listing Order. Can be `asc` or `desc`. (Default: `desc`)                                            |
 | pageOffset | int32  | Requested page number. (Default: `0`)                                                                            |
 | pageSize   | int32  | The maximum number of reviews to return per page. Acceptable values are `1` to `100`, inclusive. (Default: `10`) | 
+
 **If both movieName and userName values ​​are set, the result that satisfies both conditions is returned.**
 
 - Headers
