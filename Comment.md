@@ -48,7 +48,7 @@
 	"movieName": "Mad Max",
 	"content": "{comment_content}",
 	"createdAt": "2023-04-02T15:08:00+09:00",
-    "updatedAt": "2023-04-02T15:08:00+09:00"
+        "updatedAt": "2023-04-02T15:08:00+09:00"
 }
 ```
 
@@ -173,7 +173,7 @@
 
 ```json
 {
-	"id": 123,
+    "id": 123,
     "uid": "uid1",
     "userName": "James",
     "movieName": "Mad Max",
