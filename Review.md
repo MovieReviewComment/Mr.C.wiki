@@ -133,7 +133,7 @@
 | ---------- | ------ | ---------------------------------------------------------------------------------------------------------------- |
 | userName   | string | Keyword to search by user's name.                                                                                |
 | movieName  | string | Keyword to search by movie name.                                                                                 |
-| sortBy     | strig  | Sort criteria. Valid keys are `createdAt`, `movieName`. (Default: `createdAt`)                                   |
+| sortBy     | string  | Sort criteria. Valid keys are `createdAt`, `movieName`. (Default: `createdAt`)                                   |
 | direction  | string | Criteria for Listing Order. Can be `asc` or `desc`. (Default: `desc`)                                            |
 | pageOffset | int32  | Requested page number. (Default: `0`)                                                                            |
 | pageSize   | int32  | The maximum number of reviews to return per page. Acceptable values are `1` to `100`, inclusive. (Default: `10`) | 
