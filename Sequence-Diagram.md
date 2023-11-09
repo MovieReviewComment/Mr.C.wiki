@@ -27,23 +27,30 @@ Server ->> Client: Clear cookie
 deactivate Server
 ```
 
+
 ```mermaid
 sequenceDiagram
-activate mrc-ui
+participant User
 participant Browser
 mrc-ui ->> mrc-api: Request for sign-in
+activate mrc-ui
 activate mrc-api
+mrc-api ->> mrc-api: Create an anti-forgery state token
 mrc-api ->> /oauth2/v2/auth: Request for authentication
 activate /oauth2/v2/auth
 /oauth2/v2/auth -->> mrc-api: Return redirect url for authentication
 deactivate /oauth2/v2/auth
 mrc-api -->> Browser: Redirect to google authentication page
 deactivate mrc-api
-Browser ->> mrc-api: Return authorization code
+User ->> Browser: Input credentials (id, pw)
+Browser ->> /oauth2/v2/auth: Request for authenticate
+/oauth2/v2/auth ->> mrc-api: Redirects to sign-in url
+mrc-api ->> mrc-api: Confirm state token
+mrc-api ->> /token: Request Access token and ID token
 activate mrc-api
-mrc-api ->> /token: Requesst Access token and ID token
 /token -->> mrc-api: Return Access token and ID token
 mrc-api ->> mrc-api: Build MRC Token
-mrc-api -->> mrc-ui: Reurn MRC Token
+mrc-api -->> mrc-ui: Return MRC Token
 deactivate mrc-api
+deactivate mrc-ui
 ```
