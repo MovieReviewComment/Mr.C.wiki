@@ -2,47 +2,34 @@
 ```mermaid
 sequenceDiagram
 	participant Browser
-	participant mrc-ui
 	participant mrc-api
 	participant /oauth2/v2/auth
 	participant /token
+
+	Browser ->> mrc-api: Initiate sign-in request
 	
-	mrc-ui ->> mrc-api: Request for sign-in
-	activate mrc-ui
-	activate mrc-api
+	mrc-api ->> mrc-api: Generate anti-forgery state token
 	
-	mrc-api ->> mrc-api: Create an anti-forgery state token
+	mrc-api -->> Browser: Provide authentication URL
 	
-	mrc-api ->> /oauth2/v2/auth: Request for authentication
-	activate /oauth2/v2/auth
+	Browser ->> /oauth2/v2/auth: Request user authentication
 	
-	/oauth2/v2/auth -->> mrc-api: Return redirect URL for authentication
-	deactivate /oauth2/v2/auth
-	
-	mrc-api -->> Browser: Redirect to authentication page
-	activate Browser
-	deactivate mrc-api
-	
-	Browser ->> /oauth2/v2/auth: Request for authentication
-	deactivate Browser
-	activate /oauth2/v2/auth
-	
-	/oauth2/v2/auth ->> mrc-api: Redirects to sign-in URL with authorization code
-	activate mrc-api
-	deactivate /oauth2/v2/auth
+	/oauth2/v2/auth -->> Browser: Return sign-in redirect URL and authorization code
+
+	Browser ->> mrc-api: Request sign-in with authorization code
 	
 	mrc-api ->> mrc-api: Confirm state token
 	
-	mrc-api ->> /token: Request Access token and ID token
-	activate /token
+	mrc-api ->> /token: Request access token and ID token
+
+	/token ->> /token: Validate authorization code
+		
+	/token -->> mrc-api: Return access token and ID token
 	
-	/token -->> mrc-api: Return Access token and ID token
-	deactivate /token
+	mrc-api ->> mrc-api: Build user token
 	
-	mrc-api ->> mrc-api: Build MRC Token
-	mrc-api -->> mrc-ui: Set MRC Token as cookie
-	deactivate mrc-api
-	deactivate mrc-ui
+	mrc-api -->> Browser: Provide user token cookie and redirect URL
+
 ```
 
 # Sign-out
