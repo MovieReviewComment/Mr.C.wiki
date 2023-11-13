@@ -39,8 +39,6 @@ sequenceDiagram
 	participant mrc-api
 	
 	mrc-ui ->> mrc-api: Request sign-out
-	activate mrc-api
 	
 	mrc-api ->> mrc-ui: Clear cookie
-	deactivate mrc-api
 ```
