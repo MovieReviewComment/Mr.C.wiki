@@ -51,8 +51,8 @@ const nicknameResource = {
     "차가운"
   ],
   "COLOR": [
-	"황금",
-	"하얀"
+    "황금",
+    "하얀"
   ],
   "ANIMAL": [
     "사자",
