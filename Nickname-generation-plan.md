@@ -70,8 +70,8 @@ const nicknameResource = {
 
 ### 2. 태그 반환
 사용자의 ID 의 처음 4자를 자릅니다.
-예:
-주어진 사용자 ID -> `a0eebc99-9c0b-4ef8-bb6d-6bb9bd380a11`
+예:  
+주어진 사용자 ID -> `a0eebc99-9c0b-4ef8-bb6d-6bb9bd380a11`  
 반환 값 -> `a0ee`
 
 
