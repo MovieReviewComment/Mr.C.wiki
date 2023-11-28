@@ -1,34 +1,44 @@
 # Sign-in
+
 ```mermaid
 sequenceDiagram
 	participant Browser
 	participant mrc-api
-	participant /oauth2/v2/auth
-	participant /token
+	participant Google
 
-	Browser ->> mrc-api: Initiate sign-in request
+	Browser ->> +mrc-api: Initiate sign-in request
+	activate Browser
+	activate Browser
 	
-	mrc-api ->> mrc-api: Generate anti-forgery state token
+	mrc-api ->> mrc-api: Generate anti-forgery state
 	
-	mrc-api -->> Browser: Provide authentication URL
-	
-	Browser ->> /oauth2/v2/auth: Request user authentication
-	
-	/oauth2/v2/auth -->> Browser: Return sign-in redirect URL and authorization code
+	mrc-api ->> -Browser: Provide authentication URL
+	deactivate Browser
 
-	Browser ->> mrc-api: Request sign-in with authorization code
+	Browser ->> +Google: Request user authentication
+	activate Browser
+	
+	Google ->> -Browser: Return sign-in redirect URL and authorization code
+	deactivate Browser
+
+	Browser ->> +mrc-api: Request sign-in with authorization code
+	activate Browser
 	
 	mrc-api ->> mrc-api: Confirm state token
 	
-	mrc-api ->> /token: Request access token and ID token
+	mrc-api ->> +Google: Request access token and ID token
+	activate mrc-api
 
-	/token ->> /token: Validate authorization code
+	Google ->> Google: Validate authorization code
 		
-	/token -->> mrc-api: Return access token and ID token
+	Google ->> -mrc-api: Return access token and ID token
+	deactivate mrc-api
 	
 	mrc-api ->> mrc-api: Build user token
-	
-	mrc-api -->> Browser: Provide user token cookie and redirect URL
+
+	mrc-api ->> -Browser: Provide user token cookie and redirect URL
+	deactivate Browser
+	deactivate Browser
 ```
 
 # Sign-out
