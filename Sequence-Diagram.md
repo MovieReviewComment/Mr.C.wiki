@@ -44,10 +44,13 @@ sequenceDiagram
 # Sign-out
 ```mermaid
 sequenceDiagram
-	participant mrc-ui
+	participant Browser
 	participant mrc-api
 	
-	mrc-ui ->> mrc-api: Request sign-out
+	Browser ->>+ mrc-api: Request sign-out
+	activate Browser
 	
-	mrc-api ->> mrc-ui: Clear cookie
+
+	mrc-api ->>- Browser: Clear cookie
+	deactivate Browser
 ```
