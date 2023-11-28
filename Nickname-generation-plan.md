@@ -17,10 +17,9 @@
 
 # 태그
 
-1. 태그는 `#` 으로 시작
-2. 태그의 길이는 5로 고정. `#` 을 제외한 부분은 [크록포드 32진수](https://www.crockford.com/base32.html)의 형식을 따름
-
-예시: `#M3QB`
+형태: #{CF base32}  
+예시: `#M3QB`  
+참고: [Crockford's base32](https://www.crockford.com/base32.html)
 
 # 닉네임 생성 설계
 
