@@ -6,8 +6,7 @@
 
 # 사용자의 ID
 
-형식: UUID v4
-
+형식: UUID v4  
 예시: `a0eebc99-9c0b-4ef8-bb6d-6bb9bd380a11`
 
 # 문자열
