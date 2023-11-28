@@ -29,7 +29,6 @@ sequenceDiagram
 	mrc-api ->> mrc-api: Build user token
 	
 	mrc-api -->> Browser: Provide user token cookie and redirect URL
-
 ```
 
 # Sign-out
