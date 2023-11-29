@@ -28,8 +28,9 @@
 
 ```json
 {
-    "movieName": "Mad Max",
-    "content": "{review_content}",
+	"title": "매드맥스 리뷰~",
+	"movieName": "Mad Max",
+	"content": "{review_content}",
 }
 ```
 
@@ -42,12 +43,13 @@
 - Body (empty)
 ```json
 {
-    "id": 213,
-    "uid": "uid1",
-    "userName": "James",
-    "movieName": "Mad Max",
-    "content": "{review_content}",
-    "createdAt": "2023-04-02T15:08:00+09:00",
+	"id": 213,
+	"userId": "{UUID v4}",
+	"nickname": "신비로운 평론가 붉은 여우",
+	"title": "매드맥스 리뷰~",
+	"movieName": "Mad Max",
+	"content": "{review_content}",
+	"createdAt": "2023-04-02T15:08:00+09:00",
     "updatedAt": "2023-04-02T15:08:00+09:00"
 }
 ```
@@ -95,9 +97,10 @@
 
 ```json
 {
-    "id": 123,
-    "uid": "uid1",
-    "userName": "James",
+	"id": 123,
+    "userId": "{UUID v4}",
+	"nickname": "신비로운 평론가 붉은 여우",
+	"title": "매드맥스 리뷰~",
     "movieName": "Mad Max",
     "content": "{review_content}",
     "createdAt": "2023-04-02T15:08:00+09:00",
@@ -133,7 +136,7 @@
 | ---------- | ------ | ---------------------------------------------------------------------------------------------------------------- |
 | userName   | string | Keyword to search by user's name.                                                                                |
 | movieName  | string | Keyword to search by movie name.                                                                                 |
-| sortBy     | string  | Sort criteria. Valid keys are `createdAt`, `movieName`. (Default: `createdAt`)                                   |
+| sortBy     | strig  | Sort criteria. Valid keys are `createdAt`, `movieName`. (Default: `createdAt`)                                   |
 | direction  | string | Criteria for Listing Order. Can be `asc` or `desc`. (Default: `desc`)                                            |
 | pageOffset | int32  | Requested page number. (Default: `0`)                                                                            |
 | pageSize   | int32  | The maximum number of reviews to return per page. Acceptable values are `1` to `100`, inclusive. (Default: `10`) | 
@@ -158,16 +161,30 @@
   "reviews": [
     {
       "id": 123,
-      "uid": "uid1",
-      "userName": "James",
+      "userId": "{UUID v4}",
+      "nickname": "신비로운 평론가 붉은 여우",
+      "title": "매드맥스 리뷰~",
       "movieName": "Mad Max",
       "content": "{review_content}",
       "createdAt": "2023-04-02T15:08:00+09:00",
       "updatedAt": "2023-04-02T15:08:00+09:00"
     },
   ],
+  "pagination": {
+	"pageOffset": 0,
+	"pageSize": 10,
+	"totalPageCount": 13,
+	"direction": "desc",
+	"sortBy": "createdAt"
+  },
+  "filter": {
+	"userName": "foo", // Value 가 설정되지 않으면 Key 도 사라짐
+	"movieName": "bar" // Value 가 설정되지 않으면 Key 도 사라짐
+  }
 }
 ```
+
+**filter 는 값이 설정되는 것에 따라 결과인 json 에 필드의 유무가 달라진다.**
 
 ### Fail
 - Status code
@@ -212,8 +229,9 @@
 - Body
 ```json
 {
-    "movieName": "Mad Max",
-    "content": "{review_content}",
+	"movieName": "Mad Max",
+	"title": "매드맥스 리뷰~",
+	"content": "{review_content}",
 }
 ```
 
@@ -227,9 +245,10 @@
 
 ```json
 {
-    "id": 123,
-    "uid": "uid1",
-    "userName": "James",
+	"id": 123,
+	"userId": "{UUID v4}",
+	"nickname": "신비로운 평론가 붉은 여우",
+	"title": "매드맥스 리뷰~",
     "movieName": "Mad Max",
     "content": "{review_content}",
     "createdAt": "2023-04-02T15:08:00+09:00",
@@ -335,13 +354,19 @@
     {
       "id": 123,
       "reviewId": 456,
-      "uid": "uid1",
-      "userName": "James",
+      "userId": "{UUID v4}",
+      "nickname": "신비로운 평론가 붉은 여우",
       "content": "{reply_content}",
       "createdAt": "2023-04-02T15:08:00+09:00",
       "updatedAt": "2023-04-02T15:08:00+09:00"
     },
   ],
+  "pagination": {
+	"pageOffset": 0,
+	"pageSize": 10,
+	"totalPageCount": 13,
+	"direction": "desc",
+  }
 }
 ```
 
@@ -400,10 +425,10 @@
 
 ```json
 {
-    "id": 123,
-    "reviewId": 456,
-    "uid": "uid1",
-    "userName": "James",
+	"id": 123,
+	"reviewId": 456,
+    "userId": "{UUID v4}",
+    "nickname": "신비로운 평론가 붉은 여우",
     "content": "{reply_content}",
     "createdAt": "2023-04-02T15:08:00+09:00",
     "updatedAt": "2023-04-02T15:08:00+09:00"
