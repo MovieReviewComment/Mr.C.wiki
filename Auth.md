@@ -5,7 +5,7 @@
 
 | HTTP Method | URL                    |
 | ----------- | ---------------------- |
-| POST        | `/api/v1/auth/sign-in` |
+| GET         | `/api/v1/auth/sign-in` |
 
 - Query Parameters
 
@@ -14,11 +14,9 @@
 
 - Headers
 
-| Key            | Value Description      |
-| -------------- | ---------------------- |
-| X-MRC-ID-TOKEN | ID token from Firebase |
-
-- Body (empty)
+| Key            | Value Description    |
+| -------------- | -------------------- |
+| X-MRC-ID-TOKEN | ID token from Google | 
 
 ## Response
 
@@ -53,9 +51,9 @@
 
 - URL
 
-| HTTP Method | URL                    |
-| ----------- | ---------------------- |
-| POST        | `/api/v1/auth/sign-out` |
+| HTTP Method | URL                     |
+| ----------- | ----------------------- |
+| GET         | `/api/v1/auth/sign-out` |
 
 - Query Parameters
 
