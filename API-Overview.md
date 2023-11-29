@@ -1,15 +1,15 @@
 # Auth
 | Method | HTTP Method | URL                     | Description    | Access Level |
 | ------ | ----------- | ----------------------- | -------------- | ------------ |
-| Login  | POST        | `/api/v1/auth/sign-in`  | Login account  | -            |
-| Logout | POST        | `/api/v1/auth/sign-out` | Logout account | >= `USER`    | 
+| Login  | GET         | `/api/v1/auth/sign-in`  | Login account  | -            |
+| Logout | GET         | `/api/v1/auth/sign-out` | Logout account | >= `USER`    |
 
 # User
-| REST Method | HTTP Method | URL                   | Description     | Access Level                                                                                                                               |
-| ----------- | ----------- | --------------------- | --------------- | ------------------------------------------------------------------------------------------------------------------------------------------ |
-| Get         | GET         | `/api/v1/users/{uid}` | Get user detail | >= `USER`(In the case of `USER`, only one's own information can be processed)                                                              |
-| Replace     | PUT         | `/api/v1/users/{uid}` | Replace a user  | >= `USER`(In the case of `USER`, you can change your own profile. Access level editing is possible only in case of `DEVELOPER` or higher.) | 
-| Delete      | DELETE      | `/api/v1/users/{uid}` | Delete a user   | >= `USER`(In the case of `USER`, only one's own information can be processed)                                                              |
+| REST Method | HTTP Method | URL                      | Description     | Access Level                                                                                                                               |
+| ----------- | ----------- | ------------------------ | --------------- | ------------------------------------------------------------------------------------------------------------------------------------------ |
+| Get         | GET         | `/api/v1/users/{userId}` | Get user detail | >= `USER`(In the case of `USER`, only one's own information can be processed)                                                              |
+| Replace     | PUT         | `/api/v1/users/{userId}` | Replace a user  | >= `USER`(In the case of `USER`, you can change your own profile. Access level editing is possible only in case of `DEVELOPER` or higher.) |
+| Delete      | DELETE      | `/api/v1/users/{userId}` | Delete a user   | >= `USER`(In the case of `USER`, only one's own information can be processed)                                                              |
 
 # Review
 | REST Method | HTTP Method | URL                                            | Description            | Access Level                                                                  |
