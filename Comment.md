@@ -123,11 +123,14 @@
     "sortBy": "createdAt"
   },
   "filter": {
-    "userName": "foo", // Value 가 설정되지 않으면 Key 도 사라짐
-    "movieName": "bar" // Value 가 설정되지 않으면 Key 도 사라짐
+    "userName": "foo", // If the value is not set, the key will also disappear
+    "movieName": "bar" // If the value is not set, the key will also disappear
   }
 }
 ```
+
+**The presence of fields in the resulting JSON is determined by whether the filter value is set.**
+
 
 ### Fail
 - Status code
