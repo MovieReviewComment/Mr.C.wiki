@@ -32,9 +32,11 @@
 - Body
 ```json
 {
-    "userId": "{UUID v4}",
+    "id": "{UUID v4}",
     "nickname": "신비로운 평론가 붉은 여우",
-    "userEmail": "user1@google.com",
+    "tag": "#MQ3B",
+    "idp": "google",
+    "email": "user1@google.com",
     "accessLevel": 1 // USER: 1, DEVELOPER: 2, ADMIN: 3
 }
 ```
@@ -81,7 +83,7 @@
 - Body
 ```json
 {
-    "userEmail": "user1@google.com",
+    "email": "user1@google.com",
     "accessLevel": 1 // USER: 1, DEVELOPER: 2, ADMIN: 3
 }
 ```
@@ -94,10 +96,11 @@
 - Body
 ```json
 {
-    "userId": "{UUID v4}",
+    "id": "{UUID v4}",
     "nickname": "신비로운 평론가 붉은 여우",
-    "userEmail": "user1@google.com",
-    "userPhotoURL": "http://www.example.com/12345678/photo.png",
+    "tag": "#MQ3B",
+    "idp": "google",
+    "email": "user1@google.com",
     "accessLevel": 1 // USER: 1, DEVELOPER: 2, ADMIN: 3
 }
 ```
