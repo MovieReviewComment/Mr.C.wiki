@@ -28,9 +28,9 @@
 
 ```json
 {
-	"title": "매드맥스 리뷰~",
-	"movieName": "Mad Max",
-	"content": "{review_content}",
+    "title": "매드맥스 리뷰~",
+    "movieName": "Mad Max",
+    "content": "{review_content}",
 }
 ```
 
@@ -43,13 +43,13 @@
 - Body (empty)
 ```json
 {
-	"id": 213,
-	"userId": "{UUID v4}",
-	"nickname": "신비로운 평론가 붉은 여우",
-	"title": "매드맥스 리뷰~",
-	"movieName": "Mad Max",
-	"content": "{review_content}",
-	"createdAt": "2023-04-02T15:08:00+09:00",
+    "id": 213,
+    "userId": "{UUID v4}",
+    "nickname": "신비로운 평론가 붉은 여우",
+    "title": "매드맥스 리뷰~",
+    "movieName": "Mad Max",
+    "content": "{review_content}",
+    "createdAt": "2023-04-02T15:08:00+09:00",
     "updatedAt": "2023-04-02T15:08:00+09:00"
 }
 ```
@@ -97,10 +97,10 @@
 
 ```json
 {
-	"id": 123,
+    "id": 123,
     "userId": "{UUID v4}",
-	"nickname": "신비로운 평론가 붉은 여우",
-	"title": "매드맥스 리뷰~",
+    "nickname": "신비로운 평론가 붉은 여우",
+    "title": "매드맥스 리뷰~",
     "movieName": "Mad Max",
     "content": "{review_content}",
     "createdAt": "2023-04-02T15:08:00+09:00",
@@ -171,15 +171,15 @@
     },
   ],
   "pagination": {
-	"pageOffset": 0,
-	"pageSize": 10,
-	"totalPageCount": 13,
-	"direction": "desc",
-	"sortBy": "createdAt"
+    "pageOffset": 0,
+    "pageSize": 10,
+    "totalPageCount": 13,
+    "direction": "desc",
+    "sortBy": "createdAt"
   },
   "filter": {
-	"userName": "foo", // Value 가 설정되지 않으면 Key 도 사라짐
-	"movieName": "bar" // Value 가 설정되지 않으면 Key 도 사라짐
+    "userName": "foo", // Value 가 설정되지 않으면 Key 도 사라짐
+    "movieName": "bar" // Value 가 설정되지 않으면 Key 도 사라짐
   }
 }
 ```
@@ -229,9 +229,9 @@
 - Body
 ```json
 {
-	"movieName": "Mad Max",
-	"title": "매드맥스 리뷰~",
-	"content": "{review_content}",
+    "movieName": "Mad Max",
+    "title": "매드맥스 리뷰~",
+    "content": "{review_content}",
 }
 ```
 
@@ -245,10 +245,10 @@
 
 ```json
 {
-	"id": 123,
-	"userId": "{UUID v4}",
-	"nickname": "신비로운 평론가 붉은 여우",
-	"title": "매드맥스 리뷰~",
+    "id": 123,
+    "userId": "{UUID v4}",
+    "nickname": "신비로운 평론가 붉은 여우",
+    "title": "매드맥스 리뷰~",
     "movieName": "Mad Max",
     "content": "{review_content}",
     "createdAt": "2023-04-02T15:08:00+09:00",
@@ -362,10 +362,10 @@
     },
   ],
   "pagination": {
-	"pageOffset": 0,
-	"pageSize": 10,
-	"totalPageCount": 13,
-	"direction": "desc",
+    "pageOffset": 0,
+    "pageSize": 10,
+    "totalPageCount": 13,
+    "direction": "desc",
   }
 }
 ```
@@ -411,7 +411,7 @@
 - Body
 ```json
 {
-	"content": "{reply_content}",
+    "content": "{reply_content}",
 }
 ```
 
@@ -425,8 +425,8 @@
 
 ```json
 {
-	"id": 123,
-	"reviewId": 456,
+    "id": 123,
+    "reviewId": 456,
     "userId": "{UUID v4}",
     "nickname": "신비로운 평론가 붉은 여우",
     "content": "{reply_content}",
