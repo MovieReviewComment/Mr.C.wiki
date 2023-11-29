@@ -182,14 +182,14 @@
     "sortBy": "createdAt"
   },
   "filter": {
-    "nickame": "foo", // Value 가 설정되지 않으면 Key 도 사라짐
+    "nickame": "foo", // If the value is not set, the key will also disappear
     "title": "매드 맥스",
-    "movieName": "bar" // Value 가 설정되지 않으면 Key 도 사라짐
+    "movieName": "bar" // If the value is not set, the key will also disappear
   }
 }
 ```
 
-**filter 는 값이 설정되는 것에 따라 결과인 json 에 필드의 유무가 달라진다.**
+**The presence of fields in the resulting JSON is determined by whether the filter value is set.**
 
 ### Fail
 - Status code
