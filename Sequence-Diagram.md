@@ -24,7 +24,7 @@ sequenceDiagram
 	Browser ->> +mrc-api: Request sign-in with authorization code
 	activate Browser
 	
-	mrc-api ->> mrc-api: Confirm state token
+	mrc-api ->> mrc-api: Confirm state
 	
 	mrc-api ->> +Google: Request access token and ID token
 	activate mrc-api
