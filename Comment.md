@@ -45,6 +45,7 @@
     "id": 213,
     "userId": "{UUID v4}",
     "nickname": "신비로운 평론가 붉은 여우",
+    "tag": "#MQ3B",
     "movieName": "Mad Max",
     "content": "{comment_content}",
     "createdAt": "2023-04-02T15:08:00+09:00",
@@ -80,7 +81,7 @@
 | ---------- | ------ | ---------------------------------------------------------------------------------------------------------------- |
 | nickname   | string | Keyword to search by user's nickname.                                                                            |
 | movieName  | string | Keyword to search by movie name.                                                                                 |
-| sortBy     | strig  | Sort criteria. Valid keys are `createdAt`, `movieName`. (Default: `createdAt`)                                   |
+| sortBy     | string | Sort criteria. Valid keys are `createdAt`, `movieName`. (Default: `createdAt`)                                  |
 | direction  | string | Criteria for Listing Order. Can be `asc` or `desc`. (Default: `desc`)                                            |
 | pageOffset | int32  | Requested page number. (Default: `0`)                                                                            |
 | pageSize   | int32  | The maximum number of reviews to return per page. Acceptable values are `1` to `100`, inclusive. (Default: `10`) |
@@ -107,6 +108,7 @@
       "id": 123,
       "userId": "{UUID v4}",
       "nickname": "신비로운 평론가 붉은 여우",
+      "tag": "#MQ3B",
       "movieName": "Mad Max",
       "content": "{comment_content}",
       "createdAt": "2023-04-02T15:08:00+09:00",
@@ -185,8 +187,9 @@
 ```json
 {
     "id": 123,
-    "userId": "{UUID}",
+    "userId": "{UUID v4}",
     "nickname": "신비로운 평론가 붉은 여우",
+    "tag": "#MQ3B",
     "movieName": "Mad Max",
     "content": "{comment_content}",
     "createdAt": "2023-04-02T15:08:00+09:00",
