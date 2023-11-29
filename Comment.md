@@ -28,8 +28,8 @@
 
 ```json
 {
-	"movieName": "Mad Max",
-	"content": "{comment_content}"
+    "movieName": "Mad Max",
+    "content": "{comment_content}"
 }
 ```
 
@@ -42,11 +42,11 @@
 - Body (empty)
 ```json
 {
-	"id": 213,
-	"userId": "{UUID v4}",
-	"nickname": "신비로운 평론가 붉은 여우",
-	"movieName": "Mad Max",
-	"content": "{comment_content}",
+    "id": 213,
+    "userId": "{UUID v4}",
+    "nickname": "신비로운 평론가 붉은 여우",
+    "movieName": "Mad Max",
+    "content": "{comment_content}",
 	"createdAt": "2023-04-02T15:08:00+09:00",
     "updatedAt": "2023-04-02T15:08:00+09:00"
 }
