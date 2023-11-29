@@ -136,12 +136,13 @@
 
 | Key        | Type   | Value Description                                                                                                |
 | ---------- | ------ | ---------------------------------------------------------------------------------------------------------------- |
-| userName   | string | Keyword to search by user's name.                                                                                |
+| nickname   | string | Keyword to search by user's nickname.                                                                            |
+| title      | string | Keyword to search by review's title                                                                              | 
 | movieName  | string | Keyword to search by movie name.                                                                                 |
 | sortBy     | string | Sort criteria. Valid keys are `createdAt`, `movieName`. (Default: `createdAt`)                                   |
 | direction  | string | Criteria for Listing Order. Can be `asc` or `desc`. (Default: `desc`)                                            |
 | pageOffset | int32  | Requested page number. (Default: `0`)                                                                            |
-| pageSize   | int32  | The maximum number of reviews to return per page. Acceptable values are `1` to `100`, inclusive. (Default: `10`) | 
+| pageSize   | int32  | The maximum number of reviews to return per page. Acceptable values are `1` to `100`, inclusive. (Default: `10`) |
 
 **If both movieName and userName values ​​are set, the result that satisfies both conditions is returned.**
 
@@ -181,7 +182,8 @@
     "sortBy": "createdAt"
   },
   "filter": {
-    "userName": "foo", // Value 가 설정되지 않으면 Key 도 사라짐
+    "nickame": "foo", // Value 가 설정되지 않으면 Key 도 사라짐
+    "title": "매드 맥스",
     "movieName": "bar" // Value 가 설정되지 않으면 Key 도 사라짐
   }
 }
