@@ -6,7 +6,7 @@
     "nickname": "신비로운 시네필 황금 사자",
     "tag": "#MQ3B",
     "idp": "GOOGLE",
-    "email": "user1@google.com",
+    "email": "user1@gmail.com",
     "accessLevel": "USER" // USER, DEVELOPER, ADMIN
 }
 ```
