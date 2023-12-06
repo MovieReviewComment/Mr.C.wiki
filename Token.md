@@ -1,23 +1,12 @@
 # ID Token 
 
-```json
+```jsonc
 {
-    "uid": "uid1",
-    "displayName": "James",
+    "userId": "a0eebc99-9c0b-4ef8-bb6d-6bb9bd380a11",
+    "nickname": "신비로운 시네필 황금 사자",
+    "tag": "#MQ3B",
+    "idp": "GOOGLE",
     "email": "user1@google.com",
-    "photoURL": "http://www.example.com/12345678/photo.png",
-}
-```
-
-
-# User Token
-
-```json
-{
-    "uid": "uid1",
-    "userName": "James", // Same as ID token's displayName
-    "userEmail": "user1@google.com", // Same as ID token's email
-    "userPhotoURL": "http://www.example.com/12345678/photo.png", // Same as ID token's photoURL
-    "accessLevel": "user" // 'user', 'developer', 'admin'
+    "accessLevel": "USER" // USER, DEVELOPER, ADMIN
 }
 ```
