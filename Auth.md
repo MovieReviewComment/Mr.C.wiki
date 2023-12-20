@@ -1,34 +1,79 @@
-#  Login
+# Login
 ## Request
 
 - URL
 
-| HTTP Method | URL                    |
-| ----------- | ---------------------- |
-| GET         | `/api/v1/auth/sign-in` |
+| HTTP Method | URL                      |
+| ----------- | ------------------------ |
+| GET         | `/api/v1/google/sign-in` | 
 
 - Query Parameters
 
 | Key | Type | Value Description | 
 | --- | ---- | ----------------- |
 
-- Headers
+- Headers 
 
-| Key            | Value Description    |
-| -------------- | -------------------- |
-| X-MRC-ID-TOKEN | ID token from Google | 
+| Key | Value Description |
+| --- | ----------------- |
+
 
 ## Response
 
 ### Success
 - Status code 
-	- 200
+	- 302
+
+- Cookies (empty)
+
+- Body (empty)
+
+### Fail
+- Status code
+	- 4xx
+	- 5xx
+
+- Body
+
+```json
+{
+    "msg": "error message"
+}
+```
+
+# Get ID token
+
+## Request
+
+- URL
+
+| HTTP Method | URL                            |
+| ----------- | ------------------------------ |
+| GET         | `/api/v1/google/sign-in/token` | 
+
+- Query Parameters
+
+| Key   | Type    | Value Description                     |
+| ----- | ------- | ------------------------------------- |
+| code  | unknown | Authorization code from Google        |
+| state | UUID v4 | Random string for prevent CSRF attack |
+
+- Headers
+
+| Key           | Value Description              |
+| ------------- | ------------------------------ |
+
+## Response
+
+### Success
+- Status code 
+	- 302
 
 - Cookies
 
-| Key            | Value Description      |
-| -------------- | ---------------------- |
-| MRC_User_Token | Token from Mr.C server |
+| Key      | Value Description      |
+| -------- | ---------------------- |
+| mrcToken | Token from Mr.C server |
 
 - Body (empty)
 
@@ -62,15 +107,15 @@
 
 - Headers
 
-| Key              | Value Description      |
-| ---------------- | ---------------------- |
-| X-MRC-USER-TOKEN | Token from Mr.C server |
+| Key         | Value Description      |
+| ----------- | ---------------------- |
+| X-MRC-TOKEN | Token from Mr.C server |
 
 - Cookies
 
-| Key            | Value Description      |
-| -------------- | ---------------------- |
-| MRC_User_Token | Token from Mr.C server |
+| Key      | Value Description      |
+| -------- | ---------------------- |
+| mrcToken | Token from Mr.C server |
 
 ## Response
 
