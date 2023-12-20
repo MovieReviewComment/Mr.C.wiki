@@ -1,8 +1,9 @@
 # Auth
-| Method | HTTP Method | URL                     | Description    | Access Level |
-| ------ | ----------- | ----------------------- | -------------- | ------------ |
-| Login  | GET         | `/api/v1/auth/sign-in`  | Login account  | -            |
-| Logout | GET         | `/api/v1/auth/sign-out` | Logout account | >= `USER`    |
+| Method | HTTP Method | URL                            | Description    | Access Level |
+| ------ | ----------- | ------------------------------ | -------------- | ------------ |
+| Login  | GET         | `/api/v1/google/sign-in`       | Login account  | -            |
+| Login  | GET         | `/api/v1/google/sign-in/token` | Get ID token   | -            | 
+| Logout | GET         | `/api/v1/auth/sign-out`        | Logout account | >= `USER`    |
 
 # User
 | REST Method | HTTP Method | URL                      | Description     | Access Level                                                                                                                               |
