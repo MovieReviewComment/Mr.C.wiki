@@ -14,15 +14,15 @@
 
 - Headers
 
-| Key              | Value Description      |
-| ---------------- | ---------------------- |
-| X-MRC-USER-TOKEN | Token from Mr.C server |
+| Key         | Value Description      |
+| ----------- | ---------------------- |
+| X-MRC-TOKEN | Token from Mr.C server |
 
 - Cookies
 
-| Key            | Value Description      |
-| -------------- | ---------------------- |
-| MRC_User_Token | Token from Mr.C server |
+| Key      | Value Description      |
+| -------- | ---------------------- |
+| mrcToken | Token from Mr.C server |
 
 - Body
 
@@ -220,15 +220,15 @@
 
 - Headers
 
-| Key              | Value Description      |
-| ---------------- | ---------------------- |
-| X-MRC-USER-TOKEN | Token from Mr.C server |
+| Key         | Value Description      |
+| ----------- | ---------------------- |
+| X-MRC-TOKEN | Token from Mr.C server |
 
 - Cookies
 
-| Key            | Value Description      |
-| -------------- | ---------------------- |
-| MRC_User_Token | Token from Mr.C server |
+| Key      | Value Description      |
+| -------- | ---------------------- |
+| mrcToken | Token from Mr.C server |
 
 
 - Body
@@ -290,15 +290,15 @@
 
 - Headers
 
-| Key              | Value Description      |
-| ---------------- | ---------------------- |
-| X-MRC-USER-TOKEN | Token from Mr.C server |
+| Key         | Value Description      |
+| ----------- | ---------------------- |
+| X-MRC-TOKEN | Token from Mr.C server |
 
 - Cookies
 
-| Key            | Value Description      |
-| -------------- | ---------------------- |
-| MRC_User_Token | Token from Mr.C server |
+| Key      | Value Description      |
+| -------- | ---------------------- |
+| mrcToken | Token from Mr.C server |
 
 
 - Body (empty)
@@ -405,15 +405,15 @@
 
 - Headers
 
-| Key              | Value Description      |
-| ---------------- | ---------------------- |
-| X-MRC-USER-TOKEN | Token from Mr.C server |
+| Key         | Value Description      |
+| ----------- | ---------------------- |
+| X-MRC-TOKEN | Token from Mr.C server |
 
 - Cookies
 
-| Key            | Value Description      |
-| -------------- | ---------------------- |
-| MRC_User_Token | Token from Mr.C server |
+| Key      | Value Description      |
+| -------- | ---------------------- |
+| mrcToken | Token from Mr.C server |
 
 - Body
 ```json
@@ -471,15 +471,15 @@
 
 - Headers
 
-| Key              | Value Description      |
-| ---------------- | ---------------------- |
-| X-MRC-USER-TOKEN | Token from Mr.C server |
+| Key         | Value Description      |
+| ----------- | ---------------------- |
+| X-MRC-TOKEN | Token from Mr.C server |
 
 - Cookies
 
-| Key            | Value Description      |
-| -------------- | ---------------------- |
-| MRC_User_Token | Token from Mr.C server |
+| Key      | Value Description      |
+| -------- | ---------------------- |
+| mrcToken | Token from Mr.C server |
 
 - Body (empty)
 
