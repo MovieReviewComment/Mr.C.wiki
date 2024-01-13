@@ -1,11 +1,11 @@
-# Create Review
+# Create Comment
 ## Request
 
 - URL
 
-| HTTP Method | URL               |
-| ----------- | ----------------- |
-| POST        | `/api/v1/reviews` | 
+| HTTP Method | URL                |
+| ----------- | ------------------ |
+| POST        | `/api/v1/comments` | 
 
 - Query Parameters
 
@@ -28,9 +28,8 @@
 
 ```json
 {
-    "title": "매드맥스 리뷰~",
     "movieName": "Mad Max",
-    "content": "{review_content}",
+    "content": "{comment_content}"
 }
 ```
 
@@ -47,9 +46,8 @@
     "userId": "{UUID v4}",
     "nickname": "신비로운 평론가 붉은 여우",
     "tag": "#MQ3B",
-    "title": "매드맥스 리뷰~",
     "movieName": "Mad Max",
-    "content": "{review_content}",
+    "content": "{comment_content}",
     "createdAt": "2023-04-02T15:08:00+09:00",
     "updatedAt": "2023-04-02T15:08:00+09:00"
 }
@@ -68,78 +66,22 @@
 ```
 
 
-
-# Get Review Detail
+# List Comments
 ## Request
 
 - URL
 
-| HTTP Method | URL                          |
-| ----------- | ---------------------------- |
-| GET         | `/api/v1/reviews/{reviewId}` |
-
-- Query Parameters
-
-| Key | Type | Value Description | 
-| --- | ---- | ----------------- |
-
-- Headers
-
-| Key | Value Description |
-| --- | ----------------- |
-
-
-## Response
-
-### Success
-- Status code 
-	- 200
-- Body
-
-```json
-{
-    "id": 123,
-    "userId": "{UUID v4}",
-    "nickname": "신비로운 평론가 붉은 여우",
-    "tag": "#MQ3B",
-    "title": "매드맥스 리뷰~",
-    "movieName": "Mad Max",
-    "content": "{review_content}",
-    "createdAt": "2023-04-02T15:08:00+09:00",
-    "updatedAt": "2023-04-02T15:08:00+09:00"
-}
-```
-
-### Fail
-- Status code
-	- 4xx
-	- 5xx
-- Body
-
-```json
-{
-    "msg": "Error message"
-}
-```
-
-
-# List Reviews
-## Request
-
-- URL
-
-| HTTP Method | URL               |
-| ----------- | ----------------- |
-| GET         | `/api/v1/reviews` |
+| HTTP Method | URL                |
+| ----------- | ------------------ |
+| GET         | `/api/v1/comments` | 
 
 - Query Parameters
 
 | Key        | Type   | Value Description                                                                                                |
 | ---------- | ------ | ---------------------------------------------------------------------------------------------------------------- |
 | nickname   | string | Keyword to search by user's nickname.                                                                            |
-| title      | string | Keyword to search by review's title                                                                              | 
 | movieName  | string | Keyword to search by movie name.                                                                                 |
-| sortBy     | string | Sort criteria. Valid keys are `createdAt`, `movieName`. (Default: `createdAt`)                                   |
+| sortBy     | string | Sort criteria. Valid keys are `createdAt`, `movieName`. (Default: `createdAt`)                                  |
 | direction  | string | Criteria for Listing Order. Can be `asc` or `desc`. (Default: `desc`)                                            |
 | pageOffset | int32  | Requested page number. (Default: `0`)                                                                            |
 | pageSize   | int32  | The maximum number of reviews to return per page. Acceptable values are `1` to `100`, inclusive. (Default: `10`) |
@@ -161,15 +103,14 @@
 
 ```json
 {
-  "reviews": [
+  "comments": [
     {
       "id": 123,
       "userId": "{UUID v4}",
-      "nickname": "신비로운 평론가 붉은 여우",
+      "nickname": "신비로운 평론가 붉은 여우",
       "tag": "#MQ3B",
-      "title": "매드맥스 리뷰~",
       "movieName": "Mad Max",
-      "content": "{review_content}",
+      "content": "{comment_content}",
       "createdAt": "2023-04-02T15:08:00+09:00",
       "updatedAt": "2023-04-02T15:08:00+09:00"
     },
@@ -182,8 +123,7 @@
     "sortBy": "createdAt"
   },
   "filter": {
-    "nickame": "foo", // If the value is not set, the key will also disappear
-    "title": "매드 맥스",
+    "userName": "foo", // If the value is not set, the key will also disappear
     "movieName": "bar" // If the value is not set, the key will also disappear
   }
 }
@@ -191,6 +131,7 @@
 
 **The presence of fields in the resulting JSON is determined by whether the filter value is set.**
 
+
 ### Fail
 - Status code
 	- 4xx
@@ -204,14 +145,14 @@
 ```
 
 
-# Replace Review
+# Replace Comment
 ## Request
 
 - URL
 
-| HTTP Method | URL                          |
-| ----------- | ---------------------------- |
-| PUT         | `/api/v1/reviews/{reviewId}` |
+| HTTP Method | URL                            |
+| ----------- | ------------------------------ |
+| PUT         | `/api/v1/comments/{commentId}` | 
 
 - Query Parameters
 
@@ -230,13 +171,11 @@
 | -------- | ---------------------- |
 | mrcToken | Token from Mr.C server |
 
-
 - Body
 ```json
 {
     "movieName": "Mad Max",
-    "title": "매드맥스 리뷰~",
-    "content": "{review_content}",
+    "content": "{comment_content}",
 }
 ```
 
@@ -254,9 +193,8 @@
     "userId": "{UUID v4}",
     "nickname": "신비로운 평론가 붉은 여우",
     "tag": "#MQ3B",
-    "title": "매드맥스 리뷰~",
     "movieName": "Mad Max",
-    "content": "{review_content}",
+    "content": "{comment_content}",
     "createdAt": "2023-04-02T15:08:00+09:00",
     "updatedAt": "2023-04-02T15:08:00+09:00"
 }
@@ -274,195 +212,14 @@
 }
 ```
 
-# Delete Review
+# Delete Comment
 ## Request
 
 - URL
 
-| HTTP Method | URL                          |
-| ----------- | ---------------------------- |
-| DELETE      | `/api/v1/reviews/{reviewId}` |
-
-- Query Parameters
-
-| Key | Type | Value Description |
-| --- | ---- | ----------------- |
-
-- Headers
-
-| Key           | Value Description      |
-| ------------- | ---------------------- |
-| Authorization | Token from Mr.C server |
-
-- Cookies
-
-| Key      | Value Description      |
-| -------- | ---------------------- |
-| mrcToken | Token from Mr.C server |
-
-
-- Body (empty)
-
-
-## Response
-
-### Success
-- Status code 
-	- 200
-- Body (empty)
-
-### Fail
-- Status code
-	- 4xx
-	- 5xx
-- Body
-
-```json
-{
-    "msg": "Error message"
-}
-```
-
-
-# List Review Replies
-## Request
-
-- URL
-
-| HTTP Method | URL                                  |
-| ----------- | ------------------------------------ |
-| POST        | `/api/v1/reviews/{reviewId}/replies` | 
-
-- Query Parameters
-
-| Key        | Type   | Value Description                                                                                                |
-| ---------- | ------ | ---------------------------------------------------------------------------------------------------------------- |
-| direction  | string | Criteria for Listing Order. The sort order is `createdAt`. Can be `asc` or `desc`. (Default: `desc`)             |
-| pageOffset | int32  | Requested page number. (Default: `0`)                                                                            |
-| pageSize   | int32  | The maximum number of reviews to return per page. Acceptable values are `1` to `100`, inclusive. (Default: `10`) | 
-
-- Headers
-
-| Key | Value Description |
-| --- | ----------------- |
-
-
-## Response
-
-### Success
-- Status code 
-	- 200
-- Body
-
-```json
-{
-  "replies": [
-    {
-      "id": 123,
-      "reviewId": 456,
-      "userId": "{UUID v4}",
-      "nickname": "신비로운 평론가 붉은 여우",
-      "tag": "#MQ3B",
-      "content": "{reply_content}",
-      "createdAt": "2023-04-02T15:08:00+09:00",
-      "updatedAt": "2023-04-02T15:08:00+09:00"
-    },
-  ],
-  "pagination": {
-    "pageOffset": 0,
-    "pageSize": 10,
-    "totalPageCount": 13,
-    "direction": "desc",
-  }
-}
-```
-
-### Fail
-- Status code
-	- 4xx
-	- 5xx
-- Body
-
-```json
-{
-    "msg": "Error message"
-}
-```
-
-# Replace Review Reply
-## Request
-
-- URL
-
-| HTTP Method | URL                                            |
-| ----------- | ---------------------------------------------- |
-| PUT         | `/api/v1/reviews/{reviewId}/replies/{replyId}` | 
-
-- Query Parameters
-
-| Key | Type | Value Description |
-| --- | ---- | ----------------- |
-
-- Headers
-
-| Key           | Value Description      |
-| ------------- | ---------------------- |
-| Authorization | Token from Mr.C server |
-
-- Cookies
-
-| Key      | Value Description      |
-| -------- | ---------------------- |
-| mrcToken | Token from Mr.C server |
-
-- Body
-```json
-{
-    "content": "{reply_content}",
-}
-```
-
-
-## Response
-
-### Success
-- Status code 
-	- 200
-- Body
-
-```json
-{
-    "id": 123,
-    "reviewId": 456,
-    "userId": "{UUID v4}",
-    "nickname": "신비로운 평론가 붉은 여우",
-    "tag": "#MQ3B",
-    "content": "{reply_content}",
-    "createdAt": "2023-04-02T15:08:00+09:00",
-    "updatedAt": "2023-04-02T15:08:00+09:00"
-}
-```
-
-### Fail
-- Status code
-	- 4xx
-	- 5xx
-- Body
-
-```json
-{
-    "msg": "Error message"
-}
-```
-
-# Delete Review Reply
-## Request
-
-- URL
-
-| HTTP Method | URL                                            |
-| ----------- | ---------------------------------------------- |
-| DELETE      | `/api/v1/reviews/{reviewId}/replies/{replyId}` | 
+| HTTP Method | URL                            |
+| ----------- | ------------------------------ |
+| DELETE      | `/api/v1/comments/{commentId}` | 
 
 - Query Parameters
 
