@@ -30,14 +30,14 @@
 - Status code 
 	- 200
 - Body
-```json
+```jsonc
 {
     "id": "{UUID v4}",
     "nickname": "신비로운 평론가 붉은 여우",
     "tag": "#MQ3B",
     "idp": "google",
     "email": "user1@google.com",
-    "accessLevel": 1 // USER: 1, DEVELOPER: 2, ADMIN: 3
+    "accessLevel": 'USER' // USER: USER, DEVELOPER: DEVELOPER, ADMIN: ADMIN
 }
 ```
 
@@ -81,10 +81,10 @@
 | mrcToken | Token from Mr.C server |
 
 - Body
-```json
+```jsonc
 {
     "email": "user1@google.com",
-    "accessLevel": 1 // USER: 1, DEVELOPER: 2, ADMIN: 3
+    "accessLevel": 'USER' // USER: USER, DEVELOPER: DEVELOPER, ADMIN: ADMIN
 }
 ```
 
@@ -94,14 +94,14 @@
 - Status code 
 	- 200
 - Body
-```json
+```jsonc
 {
     "id": "{UUID v4}",
     "nickname": "신비로운 평론가 붉은 여우",
     "tag": "#MQ3B",
     "idp": "google",
     "email": "user1@google.com",
-    "accessLevel": 1 // USER: 1, DEVELOPER: 2, ADMIN: 3
+    "accessLevel": 'USER' // USER: USER, DEVELOPER: DEVELOPER, ADMIN: ADMIN
 }
 ```
 
