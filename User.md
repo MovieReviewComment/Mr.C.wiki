@@ -37,7 +37,7 @@
     "tag": "#MQ3B",
     "idp": "google",
     "email": "user1@google.com",
-    "accessLevel": 'USER' // USER: USER, DEVELOPER: DEVELOPER, ADMIN: ADMIN
+    "accessLevel": "USER" // USER: USER, DEVELOPER: DEVELOPER, ADMIN: ADMIN
 }
 ```
 
@@ -84,7 +84,7 @@
 ```jsonc
 {
     "email": "user1@google.com",
-    "accessLevel": 'USER' // USER: USER, DEVELOPER: DEVELOPER, ADMIN: ADMIN
+    "accessLevel": "USER" // USER: USER, DEVELOPER: DEVELOPER, ADMIN: ADMIN
 }
 ```
 
@@ -101,7 +101,7 @@
     "tag": "#MQ3B",
     "idp": "google",
     "email": "user1@google.com",
-    "accessLevel": 'USER' // USER: USER, DEVELOPER: DEVELOPER, ADMIN: ADMIN
+    "accessLevel": "USER" // USER: USER, DEVELOPER: DEVELOPER, ADMIN: ADMIN
 }
 ```
 
