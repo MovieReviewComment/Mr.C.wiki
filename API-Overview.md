@@ -26,10 +26,9 @@
 | Delete      | DELETE      | `/api/v1/reviews/{reviewId}/replies/{replyId}` | Delete a review reply  | >= `USER`(In the case of `USER`, only one's own information can be processed) |
 
 # Comment
-| REST Method | HTTP Method | URL                            | Description          | Access Level                                                                  |
-| ----------- | ----------- | ------------------------------ | -------------------- | ----------------------------------------------------------------------------- |
-| Create      | POST        | `/api/v1/comments`             | Create a comment     | >= `USER`                                                                     |
-| Get         | GET         | `/api/v1/comments/{commentId}` | Get a comment detail | -                                                                             | 
-| List        | GET         | `/api/v1/comments`             | List comments        | -                                                                             |
-| Replace     | PUT         | `/api/v1/comments/{commentId}` | Replace a comment    | >= `USER`(In the case of `USER`, only one's own information can be processed) |
-| Delete      | DELETE      | `/api/v1/comments/{commentId}` | Delete a comment     | >= `USER`(In the case of `USER`, only one's own information can be processed) |
+| REST Method | HTTP Method | URL                            | Description       | Access Level                                                                  |
+| ----------- | ----------- | ------------------------------ | ----------------- | ----------------------------------------------------------------------------- |
+| Create      | POST        | `/api/v1/comments`             | Create a comment  | >= `USER`                                                                     |
+| List        | GET         | `/api/v1/comments`             | List comments     | -                                                                             |
+| Replace     | PUT         | `/api/v1/comments/{commentId}` | Replace a comment | >= `USER`(In the case of `USER`, only one's own information can be processed) |
+| Delete      | DELETE      | `/api/v1/comments/{commentId}` | Delete a comment  | >= `USER`(In the case of `USER`, only one's own information can be processed) |
