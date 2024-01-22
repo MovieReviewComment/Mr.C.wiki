@@ -29,6 +29,7 @@
 | REST Method | HTTP Method | URL                            | Description       | Access Level                                                                  |
 | ----------- | ----------- | ------------------------------ | ----------------- | ----------------------------------------------------------------------------- |
 | Create      | POST        | `/api/v1/comments`             | Create a comment  | >= `USER`                                                                     |
+| Get         | GET         | `/api/v1/comments/{commentId}` | Get comment       | -                                                                             | 
 | List        | GET         | `/api/v1/comments`             | List comments     | -                                                                             |
 | Replace     | PUT         | `/api/v1/comments/{commentId}` | Replace a comment | >= `USER`(In the case of `USER`, only one's own information can be processed) |
 | Delete      | DELETE      | `/api/v1/comments/{commentId}` | Delete a comment  | >= `USER`(In the case of `USER`, only one's own information can be processed) |
