@@ -183,7 +183,7 @@
   },
   "filter": {
     "nickame": "foo", // If the value is not set, the key will also disappear
-    "title": "매드 맥스",
+    "title": "매드 맥스", // If the value is not set, the key will also disappear
     "movieName": "bar" // If the value is not set, the key will also disappear
   }
 }
