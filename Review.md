@@ -141,7 +141,7 @@
 | movieName  | string | Keyword to search by movie name.                                                                                 |
 | sortBy     | string | Sort criteria. Valid keys are `createdAt`, `movieName`. (Default: `createdAt`)                                   |
 | direction  | string | Criteria for Listing Order. Can be `asc` or `desc`. (Default: `desc`)                                            |
-| pageOffset | int32  | Requested page number. (Default: `0`)                                                                            |
+| pageOffset | int32  | Requested page number. (Default: `1`)                                                                            |
 | pageSize   | int32  | The maximum number of reviews to return per page. Acceptable values are `1` to `100`, inclusive. (Default: `10`) |
 
 **If both movieName and userName values ​​are set, the result that satisfies both conditions is returned.**
@@ -175,7 +175,7 @@
     },
   ],
   "pagination": {
-    "pageOffset": 0,
+    "pageOffset": 1,
     "pageSize": 10,
     "totalPageCount": 13,
     "direction": "desc",
@@ -338,7 +338,7 @@
 | Key        | Type   | Value Description                                                                                                |
 | ---------- | ------ | ---------------------------------------------------------------------------------------------------------------- |
 | direction  | string | Criteria for Listing Order. The sort order is `createdAt`. Can be `asc` or `desc`. (Default: `desc`)             |
-| pageOffset | int32  | Requested page number. (Default: `0`)                                                                            |
+| pageOffset | int32  | Requested page number. (Default: `1`)                                                                            |
 | pageSize   | int32  | The maximum number of reviews to return per page. Acceptable values are `1` to `100`, inclusive. (Default: `10`) | 
 
 - Headers
@@ -369,7 +369,7 @@
     },
   ],
   "pagination": {
-    "pageOffset": 0,
+    "pageOffset": 1,
     "pageSize": 10,
     "totalPageCount": 13,
     "direction": "desc",
