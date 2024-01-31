@@ -1,2 +1,2 @@
 ## Schema
-![Mr C-ERD drawio](https://github.com/MovieReviewComment/Mr.C/assets/41230920/5421a4f7-2fae-46a7-85fa-432da9c46296)
+![Mr C-ERD drawio](https://github.com/MovieReviewComment/Mr.C/assets/41230920/55836ee8-802d-405f-9828-1853d00a99be)
