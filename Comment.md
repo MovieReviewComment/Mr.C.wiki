@@ -42,14 +42,16 @@
 - Body (empty)
 ```json
 {
-    "id": 213,
-    "userId": "{UUID v4}",
-    "nickname": "신비로운 평론가 붉은 여우",
-    "tag": "#MQ3B",
-    "movieName": "Mad Max",
-    "content": "{comment_content}",
-    "createdAt": "2023-04-02T15:08:00+09:00",
-    "updatedAt": "2023-04-02T15:08:00+09:00"
+	"comment": {
+      "id": 213,
+      "userId": "{UUID v4}",
+      "nickname": "신비로운 평론가 붉은 여우",
+      "tag": "#MQ3B",
+      "movieName": "Mad Max",
+      "content": "{comment_content}",
+      "createdAt": "2023-04-02T15:08:00+09:00",
+      "updatedAt": "2023-04-02T15:08:00+09:00"
+    }
 }
 ```
 
@@ -100,7 +102,7 @@
 	- 200
 - Body
 
-```json
+```jsonc
 {
   "comments": [
     {
@@ -122,7 +124,7 @@
     "sortBy": "createdAt"
   },
   "filter": {
-    "userName": "foo", // If the value is not set, the key will also disappear
+    "nickname": "foo", // If the value is not set, the key will also disappear
     "movieName": "bar" // If the value is not set, the key will also disappear
   }
 }
@@ -188,14 +190,16 @@
 
 ```json
 {
-    "id": 123,
-    "userId": "{UUID v4}",
-    "nickname": "신비로운 평론가 붉은 여우",
-    "tag": "#MQ3B",
-    "movieName": "Mad Max",
-    "content": "{comment_content}",
-    "createdAt": "2023-04-02T15:08:00+09:00",
-    "updatedAt": "2023-04-02T15:08:00+09:00"
+    "comment": {
+      "id": 213,
+      "userId": "{UUID v4}",
+      "nickname": "신비로운 평론가 붉은 여우",
+      "tag": "#MQ3B",
+      "movieName": "Mad Max",
+      "content": "{comment_content}",
+      "createdAt": "2023-04-02T15:08:00+09:00",
+      "updatedAt": "2023-04-02T15:08:00+09:00"
+    }
 }
 ```
 
