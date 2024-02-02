@@ -43,15 +43,17 @@
 - Body (empty)
 ```json
 {
-    "id": 213,
-    "userId": "{UUID v4}",
-    "nickname": "신비로운 평론가 붉은 여우",
-    "tag": "#MQ3B",
-    "title": "매드맥스 리뷰~",
-    "movieName": "Mad Max",
-    "content": "{review_content}",
-    "createdAt": "2023-04-02T15:08:00+09:00",
-    "updatedAt": "2023-04-02T15:08:00+09:00"
+    "review": {
+      "id": 213,
+      "userId": "{UUID v4}",
+      "nickname": "신비로운 평론가 붉은 여우",
+      "tag": "#MQ3B",
+      "title": "매드맥스 리뷰~",
+      "movieName": "Mad Max",
+      "content": "{review_content}",
+      "createdAt": "2023-04-02T15:08:00+09:00",
+      "updatedAt": "2023-04-02T15:08:00+09:00"
+    }
 }
 ```
 
@@ -98,15 +100,17 @@
 
 ```json
 {
-    "id": 123,
-    "userId": "{UUID v4}",
-    "nickname": "신비로운 평론가 붉은 여우",
-    "tag": "#MQ3B",
-    "title": "매드맥스 리뷰~",
-    "movieName": "Mad Max",
-    "content": "{review_content}",
-    "createdAt": "2023-04-02T15:08:00+09:00",
-    "updatedAt": "2023-04-02T15:08:00+09:00"
+    "review": {
+      "id": 213,
+      "userId": "{UUID v4}",
+      "nickname": "신비로운 평론가 붉은 여우",
+      "tag": "#MQ3B",
+      "title": "매드맥스 리뷰~",
+      "movieName": "Mad Max",
+      "content": "{review_content}",
+      "createdAt": "2023-04-02T15:08:00+09:00",
+      "updatedAt": "2023-04-02T15:08:00+09:00"
+    }
 }
 ```
 
@@ -159,7 +163,7 @@
 	- 200
 - Body
 
-```json
+```jsonc
 {
   "reviews": [
     {
@@ -250,15 +254,17 @@
 
 ```json
 {
-    "id": 123,
-    "userId": "{UUID v4}",
-    "nickname": "신비로운 평론가 붉은 여우",
-    "tag": "#MQ3B",
-    "title": "매드맥스 리뷰~",
-    "movieName": "Mad Max",
-    "content": "{review_content}",
-    "createdAt": "2023-04-02T15:08:00+09:00",
-    "updatedAt": "2023-04-02T15:08:00+09:00"
+    "review": {
+      "id": 123,
+      "userId": "{UUID v4}",
+      "nickname": "신비로운 평론가 붉은 여우",
+      "tag": "#MQ3B",
+      "title": "매드맥스 리뷰~",
+      "movieName": "Mad Max",
+      "content": "{review_content}",
+      "createdAt": "2023-04-02T15:08:00+09:00",
+      "updatedAt": "2023-04-02T15:08:00+09:00"
+    }
 }
 ```
 
@@ -310,6 +316,73 @@
 - Status code 
 	- 200
 - Body (empty)
+
+### Fail
+- Status code
+	- 4xx
+	- 5xx
+- Body
+
+```json
+{
+    "msg": "Error message"
+}
+```
+
+# Create Review Reply
+## Request
+
+- URL
+
+| HTTP Method | URL                                  |
+| ----------- | ------------------------------------ |
+| POST        | `/api/v1/reviews/{reviewId}/replies` | 
+
+- Query Parameters
+
+| Key | Type | Value Description | 
+| --- | ---- | ----------------- |
+
+- Headers
+
+| Key           | Value Description      |
+| ------------- | ---------------------- |
+| Authorization | Token from Mr.C server |
+
+- Cookies
+
+| Key      | Value Description      |
+| -------- | ---------------------- |
+| mrcToken | Token from Mr.C server |
+
+- Body
+
+```json
+{
+    "content": "{reply_content}",
+}
+```
+
+
+## Response
+
+### Success
+- Status code 
+	- 200
+- Body (empty)
+```json
+{
+    "reply": {
+      "id": 213,
+      "userId": "{UUID v4}",
+      "nickname": "신비로운 평론가 붉은 여우",
+      "tag": "#MQ3B",
+      "content": "{reply_content}",
+      "createdAt": "2023-04-02T15:08:00+09:00",
+      "updatedAt": "2023-04-02T15:08:00+09:00"
+    }
+}
+```
 
 ### Fail
 - Status code
@@ -432,14 +505,15 @@
 
 ```json
 {
-    "id": 123,
-    "reviewId": 456,
-    "userId": "{UUID v4}",
-    "nickname": "신비로운 평론가 붉은 여우",
-    "tag": "#MQ3B",
-    "content": "{reply_content}",
-    "createdAt": "2023-04-02T15:08:00+09:00",
-    "updatedAt": "2023-04-02T15:08:00+09:00"
+    "reply": {
+      "id": 213,
+      "userId": "{UUID v4}",
+      "nickname": "신비로운 평론가 붉은 여우",
+      "tag": "#MQ3B",
+      "content": "{reply_content}",
+      "createdAt": "2023-04-02T15:08:00+09:00",
+      "updatedAt": "2023-04-02T15:08:00+09:00"
+    }
 }
 ```
 
