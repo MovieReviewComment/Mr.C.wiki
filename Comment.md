@@ -42,7 +42,7 @@
 - Body (empty)
 ```json
 {
-	"comment": {
+    "comment": {
       "id": 213,
       "userId": "{UUID v4}",
       "nickname": "신비로운 평론가 붉은 여우",
