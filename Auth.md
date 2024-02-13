@@ -107,9 +107,9 @@
 
 - Headers
 
-| Key         | Value Description      |
-| ----------- | ---------------------- |
-| X-MRC-TOKEN | Token from Mr.C server |
+| Key           | Value Description      |
+| ------------- | ---------------------- |
+| Authorization | Token from Mr.C server |
 
 - Cookies
 
