@@ -53,7 +53,7 @@
       "content": "{review_content}",
       "createdAt": "2023-04-02T15:08:00+09:00",
       "updatedAt": "2023-04-02T15:08:00+09:00"
-    }
+	}
 }
 ```
 
@@ -110,7 +110,7 @@
       "content": "{review_content}",
       "createdAt": "2023-04-02T15:08:00+09:00",
       "updatedAt": "2023-04-02T15:08:00+09:00"
-    }
+	}
 }
 ```
 
@@ -181,6 +181,7 @@
   "pagination": {
     "pageOffset": 1,
     "pageSize": 10,
+    "totalEntryCount": 123,
     "totalPageCount": 13,
     "direction": "desc",
     "sortBy": "createdAt"
@@ -444,6 +445,7 @@
   "pagination": {
     "pageOffset": 1,
     "pageSize": 10,
+    "totalEntryCount": 123,
     "totalPageCount": 13,
     "direction": "desc",
   }
