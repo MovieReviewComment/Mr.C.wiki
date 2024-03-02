@@ -108,6 +108,7 @@
       "title": "매드맥스 리뷰~",
       "movieName": "Mad Max",
       "content": "{review_content}",
+      "replyCount": 12,
       "createdAt": "2023-04-02T15:08:00+09:00",
       "updatedAt": "2023-04-02T15:08:00+09:00"
 	}
@@ -174,6 +175,7 @@
       "title": "매드맥스 리뷰~",
       "movieName": "Mad Max",
       "content": "{review_content}",
+      "replyCount": 12,
       "createdAt": "2023-04-02T15:08:00+09:00",
       "updatedAt": "2023-04-02T15:08:00+09:00"
     },
@@ -263,6 +265,7 @@
       "title": "매드맥스 리뷰~",
       "movieName": "Mad Max",
       "content": "{review_content}",
+      "replyCount": 12,
       "createdAt": "2023-04-02T15:08:00+09:00",
       "updatedAt": "2023-04-02T15:08:00+09:00"
     }
