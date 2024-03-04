@@ -37,7 +37,7 @@
 
 ```json
 {
-    "msg": "error message"
+    "messages": ["{error_message}"]
 }
 ```
 
@@ -86,7 +86,7 @@
 
 ```json
 {
-    "msg": "error message"
+    "messages": ["{error_message}"]
 }
 ```
 
@@ -132,6 +132,6 @@
 
 ```json
 {
-    "msg": "error message"
+    "messages": ["{error_message}"]
 }
 ```
