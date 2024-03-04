@@ -65,7 +65,7 @@
 
 ```json
 {
-    "msg": "Error message"
+    "messages": ["{error_message}"]
 }
 ```
 
@@ -123,7 +123,7 @@
 
 ```json
 {
-    "msg": "Error message"
+    "messages": ["{error_message}"]
 }
 ```
 
@@ -206,7 +206,7 @@
 
 ```json
 {
-    "msg": "Error message"
+    "messages": ["{error_message}"]
 }
 ```
 
@@ -280,7 +280,7 @@
 
 ```json
 {
-    "msg": "Error message"
+    "messages": ["{error_message}"]
 }
 ```
 
@@ -329,7 +329,7 @@
 
 ```json
 {
-    "msg": "Error message"
+    "messages": ["{error_message}"]
 }
 ```
 
@@ -396,7 +396,7 @@
 
 ```json
 {
-    "msg": "Error message"
+    "messages": ["{error_message}"]
 }
 ```
 
@@ -463,7 +463,7 @@
 
 ```json
 {
-    "msg": "Error message"
+    "messages": ["{error_message}"]
 }
 ```
 
@@ -530,7 +530,7 @@
 
 ```json
 {
-    "msg": "Error message"
+    "messages": ["{error_message}"]
 }
 ```
 
@@ -578,6 +578,6 @@
 
 ```json
 {
-    "msg": "Error message"
+    "messages": ["{error_message}"]
 }
 ```
