@@ -1,3 +1,22 @@
+# Table of Contents
+
+- [Login](#login)
+  - [Request](#request)
+  - [Response](#response)
+    - [Success](#success)
+    - [Fail](#fail)
+- [Get ID token](#get-id-token)
+  - [Request](#request-1)
+  - [Response](#response-1)
+    - [Success](#success-1)
+    - [Fail](#fail-1)
+- [Logout](#logout)
+  - [Request](#request-2)
+  - [Response](#response-2)
+    - [Success](#success-2)
+    - [Fail](#fail-2)
+
+
 # Login
 ## Request
 
