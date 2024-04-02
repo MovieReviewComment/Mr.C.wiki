@@ -1,7 +1,10 @@
 - [**Home**](https://github.com/MovieReviewComment/Mr.C/wiki)
 - **APIs**
   - [**API Overview**](https://github.com/MovieReviewComment/Mr.C/wiki/API-Overview)  
-  - [**API Details**](https://github.com/MovieReviewComment/Mr.C/wiki/API-Details)  
+  - [**Auth**](https://github.com/MovieReviewComment/Mr.C/wiki/Auth)  
+  - [**User**](https://github.com/MovieReviewComment/Mr.C/wiki/User)  
+  - [**Review**](https://github.com/MovieReviewComment/Mr.C/wiki/Review)  
+  - [**Comment**](https://github.com/MovieReviewComment/Mr.C/wiki/Comment)  
 - **Service Design and Architecture**  
   - [**ERD**](https://github.com/MovieReviewComment/Mr.C/wiki/ERD)  
   - [**Sequence Diagrams**](https://github.com/MovieReviewComment/Mr.C/wiki/Sequence-Diagram)  
