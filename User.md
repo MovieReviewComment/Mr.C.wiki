@@ -1,3 +1,17 @@
+# Table of Contents
+
+- [Get User Detail](#get-user-detail)
+  - [Request](#request)
+  - [Response](#response)
+    - [Success](#success)
+    - [Fail](#fail)
+- [Replace User](#replace-user)
+  - [Request](#request-1)
+  - [Response](#response-1)
+    - [Success](#success-1)
+    - [Fail](#fail-1)
+
+
 # Get User Detail
 ## Request
 
