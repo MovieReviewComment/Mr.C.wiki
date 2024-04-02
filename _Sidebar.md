@@ -1,8 +1,8 @@
-- [Home](https://github.com/MovieReviewComment/Mr.C/wiki)  
-- Service Design and Architecture  
-- APIs  
+- [Home](https://github.com/MovieReviewComment/Mr.C/wiki)
+- APIs
   - [API Overview](https://github.com/MovieReviewComment/Mr.C/wiki/API-Overview)  
   - [API Details](https://github.com/MovieReviewComment/Mr.C/wiki/API-Details)  
+- Service Design and Architecture  
   - [ERD](https://github.com/MovieReviewComment/Mr.C/wiki/ERD)  
   - [Service Diagram](https://github.com/MovieReviewComment/Mr.C/wiki/Sequence-Diagram)  
   - [Token](https://github.com/MovieReviewComment/Mr.C/wiki/Token)  
