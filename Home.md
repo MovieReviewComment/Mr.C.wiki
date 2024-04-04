@@ -1,6 +1,6 @@
 Mr.C 위키 페이지에 오신 것을 환영합니다. 위키에는 프로젝트의 API, 서비스 디자인과 아키텍처, 운영 및 정책, 그리고 엔지니어링과 관련된 문서들을 정리한 내용을 확인할 수 있습니다.
 
-# Wiki pages
+# Wiki Pages
 
 **APIs**
 - [**API Overview**](https://github.com/MovieReviewComment/Mr.C/wiki/API-Overview): 프로젝트에서 제공하는 전체 API 엔드포인트 목록 및 스펙을 간단하게 정리한 문서입니다.
