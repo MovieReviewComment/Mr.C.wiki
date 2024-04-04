@@ -12,6 +12,6 @@
   - [**Access Level**](https://github.com/MovieReviewComment/Mr.C/wiki/Access-Level)  
 - **Operation and Policy**  
   - [**Service Policy**](https://github.com/MovieReviewComment/Mr.C/wiki/Service-Policy)  
-  - [**House Rules**](https://github.com/MovieReviewComment/Mr.C/wiki/House-Rules)  
 - **Engineering**  
+  - [**Development Guidelines**](https://github.com/MovieReviewComment/Mr.C/wiki/Development-Guidelines)  
   - [**API PoC**](https://github.com/MovieReviewComment/Mr.C/wiki/API-PoC)  
