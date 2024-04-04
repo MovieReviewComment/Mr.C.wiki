@@ -16,5 +16,5 @@ Mr.C 위키 페이지에 오신 것을 환영합니다. 위키에는 프로젝�
 - **[Service Policy](https://github.com/MovieReviewComment/Mr.C/wiki/Service-Policy)**: Mr.C의 서비스 정책을 명시한 문서입니다.  
 
 **Engineering**
-- **[Development Guidelines](https://github.com/MovieReviewComment/Mr.C/wiki/Development-Guidelines)**: 프로젝트 개발에 필요한 규칙과 지침을 담은 문서입니다. Git Flow, 커밋 메시지 작성법, 주로 사용하는 편집기, 프로젝트 워크스페이스 설정 방법 및 Pull Request 규칙을 포함합니다
+- **[Development Guidelines](https://github.com/MovieReviewComment/Mr.C/wiki/Development-Guidelines)**: 프로젝트 개발에 필요한 규칙과 지침을 담은 문서입니다. Git Flow, 커밋 메시지 작성법, 사용하는 IDE, 프로젝트 워크스페이스 설정 방법 및 Pull Request 규칙을 포함합니다
 - **[API PoC](https://github.com/MovieReviewComment/Mr.C/wiki/API-PoC)**: API 개발 초기에 사용할 패키지 및 설계 방식에 대해 비교한 내용을 정리한 문서입니다.
