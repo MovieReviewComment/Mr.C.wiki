@@ -1,3 +1,5 @@
+Mr.C 위키 페이지에 오신 것을 환영합니다. 위키에는 프로젝트의 API, 서비스 디자인과 아키텍처, 운영 및 정책, 그리고 엔지니어링과 관련된 문서들을 정리한 내용을 확인할 수 있습니다.
+
 # Wiki pages
 
 **APIs**
@@ -11,7 +13,8 @@
 -  **[Access Level](https://github.com/MovieReviewComment/Mr.C/wiki/Access-Level)**: 서비스에서 정의한 인가 정책과 관련된 데이터 정의를 기록한 문서입니다.  
 
 **Operation and Policy**
-- **[Service Policy](https://github.com/MovieReviewComment/Mr.C/wiki/Service-Policy)**: 서비스 정책을 명시한 문서입니다.  
+- **[Service Policy](https://github.
+- com/MovieReviewComment/Mr.C/wiki/Service-Policy)**: 서비스 정책을 명시한 문서입니다.  
 
 **Engineering**
 - **[Development Guidelines](https://github.com/MovieReviewComment/Mr.C/wiki/Development-Guidelines)**: 프로젝트 개발에 필요한 규칙과 지침을 담은 문서입니다. Git Flow, 커밋 메시지 작성법, 주로 사용하는 편집기, 프로젝트 워크스페이스 설정 방법 및 Pull Request 규칙을 포함합니다
