@@ -14,5 +14,5 @@
   - [**Service Policy**](https://github.com/MovieReviewComment/Mr.C/wiki/Service-Policy)  
 - **Engineering**  
   - [**Development Guidelines**](https://github.com/MovieReviewComment/Mr.C/wiki/Development-Guidelines)  
-  - [**API PoC**](https://github.com/MovieReviewComment/Mr.C/wiki/API-PoC)  
+  - [**PoC**](https://github.com/MovieReviewComment/Mr.C/wiki/PoC)  
   - [**Trouble Shooting**](https://github.com/MovieReviewComment/Mr.C/wiki/Trouble-Shooting)
