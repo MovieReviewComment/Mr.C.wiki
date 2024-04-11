@@ -77,7 +77,7 @@ Open API Specification(OAS) 파일을 생성하기 위해 사용하는 패키지
 
 [https://github.com/ts-spec/tspec/pull/38](https://github.com/ts-spec/tspec/pull/38)
     
-## 요청 검증 라이브러리의 쿼리 파라미터 인코딩 이슈 해결**
+## 요청 검증 라이브러리의 쿼리 파라미터 인코딩 이슈 해결
     
 ### 문제 상황
 
@@ -95,7 +95,7 @@ Open API Specification(OAS) 파일을 생성하기 위해 사용하는 패키지
 
 ### 관련 PR 및 이슈
 
-`express-openapi-validator**`
+`express-openapi-validator`
 
 [https://github.com/sct/overseerr/issues/2010](https://github.com/sct/overseerr/issues/2010)
 
@@ -229,9 +229,9 @@ Open API Specification(OAS) 파일을 생성하기 위해 사용하는 패키지
 [https://github.com/MovieReviewComment/Mr.C/pull/86](https://github.com/MovieReviewComment/Mr.C/pull/86)
 
 
-# ORM 클라이언트 관련
+# ORM 클라이언트 관련 이슈
 
-## 확장된 ORM 클라이언트의 트랜잭션 타입 지정 문제 해결**
+## 확장된 ORM 클라이언트의 트랜잭션 타입 지정 문제 해결
     
 ### 문제 상황
 
@@ -268,9 +268,9 @@ Open API Specification(OAS) 파일을 생성하기 위해 사용하는 패키지
 [https://github.com/MovieReviewComment/Mr.C/pull/114](https://github.com/MovieReviewComment/Mr.C/pull/114)
     
 
-# 테스트 및 데이터베이스 관련
+# 테스트 및 데이터베이스 관련 이슈
 
-## 레포지토리 테스트를 위한 SQLite 활용 및 한계 극복 과정**
+## 레포지토리 테스트를 위한 SQLite 활용 및 한계 극복 과정
     
 ### 배경 및 목적
 
