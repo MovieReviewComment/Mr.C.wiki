@@ -15,3 +15,4 @@
 - **Engineering**  
   - [**Development Guidelines**](https://github.com/MovieReviewComment/Mr.C/wiki/Development-Guidelines)  
   - [**API PoC**](https://github.com/MovieReviewComment/Mr.C/wiki/API-PoC)  
+  - [**Trouble Shooting**)(https://github.com/MovieReviewComment/Mr.C/wiki/Trouble-Shooting)
