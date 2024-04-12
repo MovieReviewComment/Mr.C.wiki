@@ -17,5 +17,5 @@ Mr.C 위키 페이지에 오신 것을 환영합니다. 위키에는 프로젝�
 
 **Engineering**
 - **[Development Guidelines](https://github.com/MovieReviewComment/Mr.C/wiki/Development-Guidelines)**: 프로젝트 개발에 필요한 규칙과 지침을 담은 문서입니다. Git Flow, 커밋 메시지 작성법, 주로 사용하는 편집기, 프로젝트 워크스페이스 설정 방법 및 Pull Request 규칙을 포함합니다
-- **[API PoC](https://github.com/MovieReviewComment/Mr.C/wiki/API-PoC)**: API 개발 초기에 사용할 패키지 및 설계 방식에 대해 비교한 내용을 정리한 문서입니다.
-- **[Trouble Shooting](https://github.com/MovieReviewComment/Mr.C/wiki/Trouble-Shooting)**: 프로젝트 개발 과정에서 직면했던 다양한 기술적 이슈와 해결 과정을 정리한 문서입니다. 라이브러리 및 기능 개선, 에러 처리 및 통합, ORM 클라이언트 관련 이슈, 테스트 및 데이터베이스 관련 문제, 시스템 안정성 등 다양한 주제를 다루고 있어, 유사한 문제에 직면한 개발자들에게 참고가 될 수 있습니다.
+- **[PoC](https://github.com/MovieReviewComment/Mr.C/wiki/PoC)**: API 개발 초기에 사용할 패키지 및 설계 방식에 대해 비교한 내용을 정리한 문서입니다.
+-  **[Trouble Shooting](https://github.com/MovieReviewComment/Mr.C/wiki/Trouble-Shooting)**: 프로젝트 개발 과정에서 직면했던 다양한 기술적 이슈와 해결 과정을 정리한 문서입니다. 라이브러리 및 기능 개선, 에러 처리 및 통합, ORM 클라이언트 관련 이슈, 테스트 및 데이터베이스 관련 문제, 시스템 안정성 등 다양한 주제를 다루고 있어, 유사한 문제에 직면한 개발자들에게 참고가 될 수 있습니다.
